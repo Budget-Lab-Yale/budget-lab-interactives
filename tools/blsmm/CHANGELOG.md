@@ -2,7 +2,7 @@
 
 Entries are added at release. Snapshots: `node tools/blsmm/scripts/make-snapshot.mjs [date]`.
 
-## Unreleased
+## 2026-12-01
 
 - Launch. Replaces the Shiny app on Posit Connect with a static tool: the model (BLSMM v1.8) runs in
   the browser from the JavaScript port in `vendor/blsmm-model/`, so results update as inputs change
@@ -25,4 +25,4 @@ Entries are added at release. Snapshots: `node tools/blsmm/scripts/make-snapshot
   (a line under them describes the active scenario, replacing the presets' "?" notes) and Reset;
   then Show and Download. They sit in a sidebar beside the charts, become a two-row toolbar above
   them below about 1100px, and a phone toolbar with a full-width Figures panel.
-  Launch snapshot at `versions/<launch date>/`.
+  Launch snapshot at `versions/2026-12-01/`.
