@@ -1,0 +1,5 @@
+{
+  "marker": "aria-haspopup",
+  "budgetMs": 10000,
+  "note": "Each figure's title-inline sector dropdown renders aria-haspopup once its CSV data + sector map load (local files, no CDN) — a stable marker independent of the vendored D3/Plot chart paint."
+}

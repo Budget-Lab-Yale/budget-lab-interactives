@@ -1,0 +1,17 @@
+Industry,Industry code
+Mining and logging,11
+Construction,23
+Manufacturing,30
+Wholesale trade,42
+Retail trade,44
+"Transportation, warehousing, and utilities",48
+Information,51
+Finance and insurance,52
+Real estate and rental and leasing,53
+Professional and business services,54
+Private educational services,61
+Health care and social assistance,62
+"Arts, entertainment, and recreation",71
+Accommodation and food services,72
+Other services,81
+Total private,10
