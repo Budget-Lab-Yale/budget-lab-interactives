@@ -169,7 +169,7 @@ async function boot() {
   const joltsFiresYAxis = computeFixedYAxis(inScope(joltsFiresNormalized, joltsSectorOptions), { includeZero: true });
 
   const btosAdoptionOpts = {
-    title: "AI adoption rate",
+    title: "Figure 1. BTOS adoption rate overall and by industry",
     source: "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); Authors' calculations.",
     rows: btosNormalized,
     nationalCode: NATIONAL_CODE,
@@ -180,9 +180,10 @@ async function boot() {
     vlines: BTOS_QUESTION_CHANGE,
     note: BTOS_ADOPTION_NOTE,
   };
-  mount("btos-adoption", mountFigure, btosAdoptionOpts);
-  // Gray "context" variants (embed-only): same data and options, no dropdown,
-  // sectors in one gray behind the black national/total line.
+  // Figures 1-3 are drawn only in the gray "context" style: no dropdown,
+  // sectors in one gray behind the black national/total line. The -gray
+  // slugs are kept as aliases so existing embeds keep working.
+  mount("btos-adoption", mountGrayFigure, btosAdoptionOpts);
   mount("btos-adoption-gray", mountGrayFigure, btosAdoptionOpts);
 
   // Figure 1b: BTOS AI adoption by employment size class. The national line
@@ -213,7 +214,7 @@ async function boot() {
   });
 
   const joltsHiresOpts = {
-    title: "Hire rate",
+    title: "Figure 2. JOLTS hire rate overall and by industry",
     source: "U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS).",
     rows: joltsHiresNormalized,
     nationalCode: NATIONAL_CODE,
@@ -223,11 +224,11 @@ async function boot() {
     xTickFormat: "year",   // 2021 Q4 onward: per-quarter labels would overlap
     seriesLabels: joltsSeriesLabels,
   };
-  mount("jolts-hires", mountFigure, joltsHiresOpts);
+  mount("jolts-hires", mountGrayFigure, { ...joltsHiresOpts, nationalLabel: joltsSeriesLabels[NATIONAL_CODE] });
   mount("jolts-hires-gray", mountGrayFigure, { ...joltsHiresOpts, nationalLabel: joltsSeriesLabels[NATIONAL_CODE] });
 
   const joltsFiresOpts = {
-    title: "Layoff rate",
+    title: "Figure 3. JOLTS layoff rate overall and by industry",
     source: "U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS).",
     rows: joltsFiresNormalized,
     nationalCode: NATIONAL_CODE,
@@ -237,7 +238,7 @@ async function boot() {
     xTickFormat: "year",   // 2021 Q4 onward: per-quarter labels would overlap
     seriesLabels: joltsSeriesLabels,
   };
-  mount("jolts-fires", mountFigure, joltsFiresOpts);
+  mount("jolts-fires", mountGrayFigure, { ...joltsFiresOpts, nationalLabel: joltsSeriesLabels[NATIONAL_CODE] });
   mount("jolts-fires-gray", mountGrayFigure, { ...joltsFiresOpts, nationalLabel: joltsSeriesLabels[NATIONAL_CODE] });
 
   // Figures 4 & 5: sector vs. national scatter, one dot per quarter, from
@@ -256,7 +257,8 @@ async function boot() {
   const xLabel = "Share using AI (quarterly mean)";
 
   mount("hires-scatter", mountScatterFigure, {
-    title: "Hires rate vs. AI adoption",
+    title: "Figure 4. Hires rate vs. AI adoption",
+    subtitle: "Vertical is hiring rate (level) and horizontal is AI adoption, each point is an industry-quarter",
     source: scatterSource,
     rows: hiresScatterRows,
     nationalCode: NATIONAL_CODE,
@@ -269,7 +271,8 @@ async function boot() {
   });
 
   mount("fires-scatter", mountScatterFigure, {
-    title: "Layoffs rate vs. AI adoption",
+    title: "Figure 5. Layoffs rate vs. AI adoption",
+    subtitle: "Vertical is layoffs rate (level) and horizontal is AI adoption, each point is an industry-quarter",
     source: scatterSource,
     rows: firesScatterRows,
     nationalCode: NATIONAL_CODE,
