@@ -45,7 +45,9 @@
   }
 
   var iframe = document.createElement('iframe');
-  iframe.id        = 'tbl-embed-' + tool + '-' + Math.random().toString(36).slice(2, 8);
+  // A nested data-tool ("tool/versions/<date>", "tool/<figure>") loses its slashes, so the id
+  // is a valid CSS selector for anything that looks the iframe up by id.
+  iframe.id        = 'tbl-embed-' + tool.replace(/[^A-Za-z0-9_-]/g, '-') + '-' + Math.random().toString(36).slice(2, 8);
   iframe.src       = toolsBase + tool + '/' + (linkState ? '#' + linkState : '');
   iframe.title     = me.getAttribute('data-title') || tool;
   iframe.scrolling = 'no';
@@ -114,8 +116,7 @@
           wrapper.scrollIntoView({ block: 'start' });
         }
       },
-    // The element, not '#' + id: a snapshot's id contains '/' (data-tool="<slug>/versions/<date>"),
-    // which is not a valid selector, so a selector left snapshot embeds unsized at 100px.
+    // The element, not '#' + id, so iframe-resizer never parses the id as a selector.
     }, iframe);
 
     // iframe-resizer's content script doesn't listen for window resize.
