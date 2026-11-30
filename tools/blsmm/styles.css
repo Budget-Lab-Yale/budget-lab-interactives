@@ -636,6 +636,11 @@ html.iframed .tracker-shell { padding: 16px 16px 24px; }
 .builder-summary { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--tbl-border); }
 .builder-summary h3 { margin: 0 0 4px; font-size: 16px; font-weight: var(--tw-bold); color: var(--tbl-navy); }
 
+/* Embedded, iframe-resizer makes the frame as tall as its content, so the sidebar and the
+   drawer never scroll themselves; `contain` would then stop the wheel reaching the host page. */
+.iframed .tracker-sidebar,
+.iframed .builder { overscroll-behavior: auto; }
+
 /* --- Narrow viewport ------------------------------------------------------ */
 /* Toolbar: below the width where two chart columns fit beside the sidebar (2 x 404 + 10 gap +
    240 sidebar + 16 gap = 1074px of shell content), the controls become two rows above the

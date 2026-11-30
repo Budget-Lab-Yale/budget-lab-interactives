@@ -2,6 +2,11 @@
 
 Entries are added at release. Snapshots: `node tools/blsmm/scripts/make-snapshot.mjs [date]`.
 
+## Unreleased
+
+- Embedded, the mouse wheel over the sidebar or the Custom scenario drawer scrolls the host page
+  again. Both kept scroll from leaving them, but embedded they never scroll themselves.
+
 ## 2026-12-01
 
 - Launch. Replaces the Shiny app on Posit Connect with a static tool: the model (BLSMM v1.8) runs in
