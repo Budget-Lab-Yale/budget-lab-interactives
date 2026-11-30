@@ -19,7 +19,7 @@ Entries are added at release. Snapshots: `node tools/blsmm/scripts/make-snapshot
   dashed, and the legend always shown, including at baseline (where only the baseline is drawn);
   two-variable legends one variable per row; chart cards the same height; hovering a chart marks
   the same year on the others; PNG downloads carry the source line and a scenario note (preset, or
-  each changed input with its size and years). Version 2.0. Headline numbers drawn as open stats;
+  each changed input with its size and years). Version 1.8.1, the model release. Headline numbers drawn as open stats;
   "?" notes open on hover. Two chart columns at every laptop embed width (the Shiny app showed one),
   three on a wide standalone screen. Controls: Custom scenario, the presets as one divided pill
   (a line under them describes the active scenario, replacing the presets' "?" notes) and Reset;
