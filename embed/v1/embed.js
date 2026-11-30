@@ -1,6 +1,6 @@
 /**
  * Budget Lab Interactives — embed loader
- * @version 1.1.0
+ * @version 1.1.1
  * Snippet: <script src=".../embed/v1/embed.js" data-tool="..."></script>
  * Docs: https://github.com/Budget-Lab-Yale/budget-lab-interactives#embedding
  * MIT licensed.
@@ -34,7 +34,9 @@
   wrapper.style.cssText = 'position:relative !important;display:block !important;width:100% !important;max-width:100% !important;height:' + initialHeight + ';';
 
   var iframe = document.createElement('iframe');
-  iframe.id        = 'tbl-embed-' + tool + '-' + Math.random().toString(36).slice(2, 8);
+  // The id becomes a CSS selector for iFrameResize, so a nested data-tool
+  // ("tool/versions/<date>", "tool/<figure>") must lose its slashes.
+  iframe.id        = 'tbl-embed-' + tool.replace(/[^A-Za-z0-9_-]/g, '-') + '-' + Math.random().toString(36).slice(2, 8);
   iframe.src       = toolsBase + tool + '/';
   iframe.title     = me.getAttribute('data-title') || tool;
   iframe.scrolling = 'no';

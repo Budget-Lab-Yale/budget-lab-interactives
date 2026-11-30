@@ -1,0 +1,17 @@
+jolts_code,btos_code,match
+10,10,exact
+23,23,exact
+42,42,exact
+44,44,exact
+51,51,exact
+52,52,exact
+53,53,exact
+62,62,exact
+71,71,exact
+72,72,exact
+81,81,exact
+30,31,exact
+61,61,exact
+11,21,approx
+48,48,approx
+54,54,approx
