@@ -9,8 +9,8 @@
  * sync() redraws from the app's state after every recompute.
  * =========================================================================== */
 
-import { INPUTS, SECTIONS, SHAPES, YEARS, N_YEARS, baselinePath } from './inputs.js?v=cee141ead0';
-import { fixed, signedDelta, parseDelta } from './format.js?v=cee141ead0';
+import { INPUTS, SECTIONS, SHAPES, YEARS, N_YEARS, baselinePath } from './inputs.js?v=650cde4019';
+import { fixed, signedDelta, parseDelta } from './format.js?v=650cde4019';
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
