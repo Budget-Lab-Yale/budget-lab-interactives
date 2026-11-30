@@ -12,7 +12,7 @@
  * original fiscal years (as presets keep theirs). Decided 2026-11-25.
  * =========================================================================== */
 
-import { INPUTS, INPUT_BY_KEY, PRESETS, N_YEARS, zeroInputDeltas, presetDeltas } from './inputs.js?v=cee141ead0';
+import { INPUTS, INPUT_BY_KEY, PRESETS, N_YEARS, zeroInputDeltas, presetDeltas } from './inputs.js?v=650cde4019';
 
 export function encodeState(state) {
   const p = new URLSearchParams();
