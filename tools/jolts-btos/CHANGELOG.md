@@ -2,6 +2,13 @@
 
 Tool-specific change history. Embed-loader and shared-asset changes are tracked in the [root CHANGELOG](../../CHANGELOG.md).
 
+## 2026-11-30
+
+- Numbered figure titles: "Figure 1. BTOS adoption rate overall and by industry", "Figure 2. JOLTS hire rate overall and by industry", "Figure 3. JOLTS layoff rate overall and by industry", "Figure 4. Hires rate vs. AI adoption", "Figure 5. Layoffs rate vs. AI adoption". The gray variants share the titles of their colored figures. The sector dropdowns are unchanged.
+- Figures 1–3 (`btos-adoption`, `jolts-hires`, `jolts-fires`, and the full tool page) now draw only the gray version: no sector dropdown, sectors in light gray behind the bold black overall line. The `-gray` slugs still work and show the same chart.
+- The line-chart hover box labels the quarter as "Q1 2025" instead of a month. This also fixes a bug: the hover code read the first-of-quarter dates (e.g. `2025-01-01`) as UTC midnight, which is the day before in US time zones, so hovering on 2025 Q1 showed "Dec 2024". Dates are now read as local dates, as the chart already did. The CSVs are unchanged.
+- The two scatter figures have a subtitle explaining the axes and points. `charts.js` `mountScatterFigure` has a new optional `subtitle` setting.
+
 ## 2026-11-17
 
 - Label changes on all figures. "BTOS" and "JOLTS" are gone from figure titles and scatter axis labels. The scatter x-axis now reads "Share using AI (quarterly mean)". "Fire(s)" is now "layoff(s)" in titles, axis labels and the fire-rate embed page titles. Embed slugs (`jolts-fires`, `fires-scatter`, …) are unchanged. The all-sector BTOS line is labeled "Overall" instead of "National", and the size figure's line "Overall (employment-weighted)", in legends, tooltips and notes. The JOLTS "Total private" label is unchanged. Every figure that shows the BTOS adoption rate has "Authors' calculations" added to its source line.

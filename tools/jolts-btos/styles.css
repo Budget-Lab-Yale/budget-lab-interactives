@@ -86,6 +86,13 @@ html.iframed .tracker-shell { padding: 16px 16px 24px; }
   letter-spacing: -0.005em;
 }
 
+.figure-subtitle {
+  margin: -4px 0 10px;
+  font-size: 13px;
+  font-weight: var(--tw-semi);
+  color: var(--tbl-text-muted);
+}
+
 /* Inline-title dropdown — the sector name inside the figure title is itself
    a clickable selector. Looks like the surrounding title text (same font,
    weight, color, size) with a thin outline + caret to signal interactivity. */
