@@ -541,6 +541,12 @@ function createChartController({ canvas, canvasScroll, legendSlot, rows, chart }
     attachCrosshair(svg, {
       rows: dataInScope.map(r => ({ time: r.time, series: r.series, value: r._y })),
       xField: "time", yField: "value", seriesField: "series",
+      // Parse "YYYY-MM-DD" as a local date (like the chart itself). The
+      // crosshair's default, new Date("YYYY-MM-DD"), reads it as UTC
+      // midnight, which is the previous day in US time zones, so a
+      // first-of-quarter date was labeled with the prior month/quarter.
+      xParse: v => +parseDate(v),
+      xFormat: v => { const d = new Date(v); return `Q${quarterOf(d)} ${d.getFullYear()}`; },
       yFormat: v => Number.isFinite(v) ? `${v.toFixed(2)}${units}` : "—",
       colors,
       dashedSeries: dashedNames,
@@ -904,11 +910,12 @@ function createScatterController({ canvas, canvasScroll, rows, chart }) {
 //   nationalCode, sectorOptions ([{id,label}], no "all" — required single
 //   selection, defaults to the first option), colorForSector (code => hex),
 //   xAxisPolicy, yAxisPolicy (fixed domains, computed once from the full row
-//   set), xLabel, yLabel (axis captions).
+//   set), xLabel, yLabel (axis captions),
+//   subtitle (optional line under the title).
 // }
 export function mountScatterFigure(container, opts) {
   const {
-    title, source, rows, nationalCode,
+    title, subtitle, source, rows, nationalCode,
     sectorOptions, colorForSector, xAxisPolicy, yAxisPolicy, xLabel, yLabel,
   } = opts;
 
@@ -945,6 +952,12 @@ export function mountScatterFigure(container, opts) {
     (newId) => { selected = newId; titleH._select.refresh(newId); draw(); },
   );
   card.insertBefore(titleH, card.firstChild);
+  if (subtitle) {
+    const sub = document.createElement("p");
+    sub.className = "figure-subtitle";
+    sub.textContent = subtitle;
+    titleH.after(sub);
+  }
 
   draw();
   appendXAxisTitle(canvas, xLabel);
