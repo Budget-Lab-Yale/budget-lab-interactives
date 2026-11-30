@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>PREVIEW: all figures (colored + gray) &mdash; JOLTS &amp; BTOS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../../assets/style-guide/fonts.css">
+  <link rel="stylesheet" href="../../assets/style-guide/colors.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .preview-section { margin: 32px 0 8px; font-family: inherit; font-size: 1.1rem; color: #555; }
+    .preview-section code { font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <!-- Internal preview page (not linked from anywhere, not an embed target):
+       every figure in this tool, including the embed-only gray variants, on
+       one page. Uses the same app.js, so it always reflects current code/data. -->
+  <div class="tracker-shell">
+    <header class="tracker-header">
+      <h1 class="tracker-title">PREVIEW &mdash; JOLTS &amp; BTOS: all figures incl. gray variants</h1>
+    </header>
+
+    <main class="jb-main">
+      <h2 class="preview-section">BTOS AI adoption rate &mdash; <code>btos-adoption</code> / <code>btos-adoption-gray</code></h2>
+      <div class="jb-figure-mount" id="fig-btos-adoption"></div>
+      <div class="jb-figure-mount" id="fig-btos-adoption-gray"></div>
+
+      <h2 class="preview-section">BTOS AI adoption by firm size &mdash; <code>btos-adoption-size</code></h2>
+      <div class="jb-figure-mount" id="fig-btos-adoption-size"></div>
+
+      <h2 class="preview-section">JOLTS hire rate &mdash; <code>jolts-hires</code> / <code>jolts-hires-gray</code></h2>
+      <div class="jb-figure-mount" id="fig-jolts-hires"></div>
+      <div class="jb-figure-mount" id="fig-jolts-hires-gray"></div>
+
+      <h2 class="preview-section">JOLTS fire rate &mdash; <code>jolts-fires</code> / <code>jolts-fires-gray</code></h2>
+      <div class="jb-figure-mount" id="fig-jolts-fires"></div>
+      <div class="jb-figure-mount" id="fig-jolts-fires-gray"></div>
+
+      <h2 class="preview-section">Scatters &mdash; <code>hires-scatter</code> / <code>fires-scatter</code></h2>
+      <div class="jb-figure-mount" id="fig-hires-scatter"></div>
+      <div class="jb-figure-mount" id="fig-fires-scatter"></div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
