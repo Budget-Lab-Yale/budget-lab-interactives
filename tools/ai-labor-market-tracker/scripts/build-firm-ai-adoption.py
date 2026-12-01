@@ -1,11 +1,12 @@
 """Build the Firm AI Adoption tab's figure CSVs from the JOLTS & BTOS data.
 
-Reads the JOLTS & BTOS tool's source CSVs (tools/jolts-btos/data/ by default)
+Reads the JOLTS & BTOS source CSVs (scripts/source-data/jolts-btos/ by default;
+the standalone jolts-btos tool they came from was removed in Dec 2026)
 and writes one tracker-format data.csv per figure under
 data/firm-ai-adoption/<figure>/. Run it whenever the JOLTS & BTOS data are
 refreshed, then rebuild the manifest:
 
-    python scripts/build-firm-ai-adoption.py [path/to/jolts-btos/data]
+    python scripts/build-firm-ai-adoption.py [path/to/source/csvs]
     python scripts/build-firm-ai-adoption.py && python scripts/build-manifest.py
 
 Each figure has a title-inline dropdown whose id is also a CSV column
@@ -29,7 +30,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TAB_DIR = HERE.parent / "data" / "firm-ai-adoption"
-DEFAULT_SRC = HERE.parent.parent / "jolts-btos" / "data"
+DEFAULT_SRC = HERE / "source-data" / "jolts-btos"
 
 NATIONAL = "10"
 BTOS_EXCLUDE = {"XX"}  # multi-sector firms: no JOLTS crosswalk, not shown
