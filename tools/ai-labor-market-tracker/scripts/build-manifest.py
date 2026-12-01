@@ -58,6 +58,12 @@ _X_AXIS_POLICY = {
     "additionalProperties": False,
     "properties": {
         "anchorAtZero": {"type": "boolean"},
+        # Numeric-axis domain controls; used by scatter charts (whose x-axis
+        # is a value, not time). Same meaning as in yAxisPolicy.
+        "min": {"type": "number"},
+        "max": {"type": "number"},
+        "includeZero": {"type": "boolean"},
+        "tickCount": {"type": "integer", "minimum": 1},
         "markers": {
             "type": "array",
             "items": {
@@ -70,6 +76,8 @@ _X_AXIS_POLICY = {
                     "style": {"type": "string", "enum": ["dashed", "solid"]},
                     "color": {"type": "string"},
                     "strokeWidth": {"type": "number"},
+                    # Draw `label` as text at the top of the line.
+                    "showLabel": {"type": "boolean"},
                 },
             },
         },
@@ -139,9 +147,14 @@ _SELECTOR = {
 }
 
 _CHART_COMMON_PROPS = {
-    "chartType": {"type": "string", "enum": ["line"]},
+    "chartType": {"type": "string", "enum": ["line", "scatter"]},
     "xAxisType": {"type": "string", "enum": ["numeric", "temporal", "quarterly"]},
     "x_axis_title": {"type": "string"},
+    # Rotated title beside the y-axis (scatter charts only).
+    "y_axis_title": {"type": "string"},
+    # Unit suffix for tick labels and tooltips (e.g. "%"). When omitted, line
+    # charts infer "%" from a subtitle mentioning percent.
+    "units": {"type": "string"},
     "xAxisPolicy": _X_AXIS_POLICY,
     "yAxisPolicy": _Y_AXIS_POLICY,
     "title": {"type": "string"},
@@ -159,7 +172,8 @@ _CHART_COMMON_PROPS = {
         "additionalProperties": {
             "type": "object",
             "additionalProperties": False,
-            "properties": {"dashed": {"type": "boolean"}},
+            "properties": {"dashed": {"type": "boolean"},
+                           "bold": {"type": "boolean"}},
         },
     },
     # Optional display-name mapping: short data keys in the CSV's
@@ -250,6 +264,10 @@ TRACKER_SCHEMA = {
                     "id": {"type": "string"},
                     "label": {"type": "string"},
                     "description": {"type": "string"},
+                    # Hidden tabs are built and validated as usual but left
+                    # out of the tab bar and the Download All zip; they can
+                    # still be opened directly with ?tab=<id>.
+                    "hidden": {"type": "boolean"},
                     "figureDefaults": FIGURE_DEFAULTS_SCHEMA,
                     "sections": {
                         "type": "array",
@@ -424,6 +442,7 @@ def _scan_csv(path: Path, x_axis_type: str, ci_cols: list[str],
               dim_cols: list[str],
               series_field: str = "series",
               variant_x_axis_types: dict[str, str] | None = None,
+              numeric_cols: list[str] | None = None,
               ) -> tuple[set[str], dict[str, set[str]]]:
     """Validate every row in a CSV. Returns (series_seen, dim_values_seen)
     where dim_values_seen maps each requested dimension column to the set
@@ -461,6 +480,12 @@ def _scan_csv(path: Path, x_axis_type: str, ci_cols: list[str],
                     f"reference a {ci_col!r} column the CSV does not have. Remove "
                     f"it from confidence_bands if no longer needed, or add the "
                     f"column to the CSV.")
+        numeric_cols = numeric_cols or []
+        for num_col in numeric_cols:
+            if num_col not in cols:
+                raise ValueError(
+                    f"{path}: CSV is missing the {num_col!r} column, which a "
+                    f"scatter chart needs for its x-axis values.")
         for dim_col in dim_cols:
             if dim_col not in cols:
                 raise ValueError(
@@ -487,7 +512,7 @@ def _scan_csv(path: Path, x_axis_type: str, ci_cols: list[str],
                 except ValueError:
                     raise ValueError(
                         f"{path} row {i}: value {row['value']!r} not numeric") from None
-            for ci_col in ci_cols:
+            for ci_col in [*ci_cols, *numeric_cols]:
                 v = row.get(ci_col, "")
                 if v != "":
                     try:
@@ -562,6 +587,7 @@ def validate_figure_data(figure: dict, folder: Path,
             csv_path, x_axis_type, ci_cols, [c for c, _ in required_dim_cols],
             series_field=series_field,
             variant_x_axis_types=variant_x_axis_types or None,
+            numeric_cols=["x"] if chart.get("chartType") == "scatter" else None,
         )
 
         # Every dimension value declared in config must appear in data. When it

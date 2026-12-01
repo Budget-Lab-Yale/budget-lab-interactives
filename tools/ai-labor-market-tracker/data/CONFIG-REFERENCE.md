@@ -43,6 +43,7 @@ After any edit, run `python scripts/build-manifest.py` to regenerate
 | `id` | string | yes | URL slug; matches the figure-folder parent dir. |
 | `label` | string | yes | Display name in the tab bar. |
 | `description` | string | optional | Renders in the sidebar above the figure list. |
+| `hidden` | boolean | optional | When `true`, the tab is still built and validated but left out of the tab bar and the Download All zip. It can still be opened directly at `?tab=<id>`. |
 | `figureDefaults` | object | optional | Chart-block fields inherited by every figure in the tab (see chart fields below). Tab default beats no setting; chart-level beats tab default; variant override beats both. |
 | `sections` | array | optional | Groups figures in the sidebar. Order is display order. Mutually exclusive with the tab-level `figures` field. |
 | `sections[].id` | string | yes | Slug; only used internally as a stable section identifier. |
@@ -83,7 +84,7 @@ lists, `section` from which section's `figures` list contains it.
 | field | type | required | notes |
 |---|---|---|---|
 | `chartLetter` | string | optional | Single letter (`a`, `b`, …). Required on multi-chart figures so the supertitle reads "Figure 1a / 1b"; omitted on single-chart figures. |
-| `chartType` | enum | yes | Currently only `line`. |
+| `chartType` | enum | yes | `line` or `scatter`. A scatter chart plots one dot per CSV row: the `x` column on the x-axis and `value` on the y-axis; `time` (YYYYQ#) is only the dot's hover label. |
 
 #### Text
 
@@ -93,6 +94,7 @@ lists, `section` from which section's `figures` list contains it.
 | `subtitle` | string | optional | Card subtitle (below the title). Supports `{toggleId}` / `{selectorId}` tokens, replaced with the active option's label (e.g. `Dissimilarity index (percentage points). {variant} baseline.` → `… (percentage points). Rolling 12-month baseline.`). Resolved for both the live chart and the PNG export. |
 | `source` | string | optional | Source line below the chart. |
 | `note` | string | optional | Note line below the chart, above the source. Supports the same `{toggleId}` / `{selectorId}` label tokens as `subtitle`. |
+| `units` | string | optional | Suffix for tick labels and tooltips, e.g. `"%"`. When omitted, line charts use `%` if the subtitle mentions percent. |
 
 #### Axes
 
@@ -100,8 +102,10 @@ lists, `section` from which section's `figures` list contains it.
 |---|---|---|---|
 | `xAxisType` | enum | yes (can inherit) | One of `numeric`, `temporal`, `quarterly`. Determines how `time` values in the CSV are parsed. Can be inherited from `tab.figureDefaults`. |
 | `x_axis_title` | string | optional | Text below the x-axis (e.g., `"Months from baseline"`). |
+| `y_axis_title` | string | optional | Scatter only. Rotated title beside the y-axis. |
+| `xAxisPolicy.min` / `max` / `includeZero` / `tickCount` | | optional | Scatter only (numeric x-axis). Same meaning as the `yAxisPolicy` fields. |
 | `xAxisPolicy.anchorAtZero` | boolean | optional | Numeric x-axis only. When `true`, extends the visible x-domain to include 0 even if the data starts later. |
-| `xAxisPolicy.markers` | array | optional | Vertical reference lines (e.g., the SDID treatment marker). Each `{x, label?, style?, color?, strokeWidth?}`. `style` is `dashed` or `solid`. |
+| `xAxisPolicy.markers` | array | optional | Vertical reference lines (e.g., the SDID treatment marker). Each `{x, label?, style?, color?, strokeWidth?, showLabel?}`. `style` is `dashed` or `solid`. `showLabel: true` draws `label` at the top of the line. |
 | `yAxisPolicy.min` | number | optional | Hard floor for the y-axis. |
 | `yAxisPolicy.max` | number | optional | Hard ceiling for the y-axis. |
 | `yAxisPolicy.includeZero` | boolean | optional | When `true` and no hard min/max, always extend the y-domain to include 0. |
@@ -115,7 +119,7 @@ lists, `section` from which section's `figures` list contains it.
 | `series_field` | string | optional | CSV column that identifies series. Default `"series"`. |
 | `series_order` | array | optional | Array of series keys, in render order. When set, also acts as an **inclusion filter** — only listed series render. |
 | `series_colors` | object | optional | `{ <seriesKey>: color }`. Overrides palette assignment for specific series. `color` is a named palette color (`blue`, `amber`, `violet`, `green`, `red`, `rose`, `russet`, their `-light` variants, plus `black`, `grey`, `navy`) or a raw `"#hex"`. |
-| `series_styles` | object | optional | `{ <seriesKey>: { dashed: true } }`. Currently the only style flag is `dashed`. |
+| `series_styles` | object | optional | `{ <seriesKey>: { dashed: true } }` or `{ <seriesKey>: { bold: true } }`. A bold series is drawn thicker and on top (e.g. an overall line among many sector lines). |
 | `series_labels` | object | optional | `{ <seriesKey>: "Display name" }`. Optional display mapping; lets the CSV use short keys while the legend/tooltip show full names. All other refs (`series_order`, `series_colors`, `series_styles`, `confidence_bands.series`) continue to use the short key. |
 
 #### Confidence band
@@ -160,6 +164,7 @@ Optional columns:
 | `lower_ci`, `upper_ci` | Required if a chart's `confidence_bands` references these column names. |
 | `variant` | Required if the chart declares `variants`. Each row's value matches one `variants[].id`. |
 | `<selectorId>` | Required if the chart declares a selector. Column name equals the selector's `id`; values match `options[].id`. |
+| `x` | Required on `scatter` charts: the numeric x-value. |
 
 The validator parses every row and fails the build on malformed time
 values, non-numeric values, missing required columns, or referenced

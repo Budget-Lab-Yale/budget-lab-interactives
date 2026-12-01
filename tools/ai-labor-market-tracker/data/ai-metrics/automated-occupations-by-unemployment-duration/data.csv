@@ -187,6 +187,10 @@ time,series,variant,value
 2026-09-02,15-26 Weeks,observed,75.5449
 2026-09-02,27+ Weeks,observed,73.475
 2026-09-02,5-14 Weeks,observed,70.795
+2026-10-02,<5 Weeks,observed,69.0182
+2026-10-02,15-26 Weeks,observed,74.982
+2026-10-02,27+ Weeks,observed,74.6522
+2026-10-02,5-14 Weeks,observed,72.5156
 2022-11-02,<5 Weeks,missing-as-zero,2.6037
 2022-11-02,15-26 Weeks,missing-as-zero,1.9126
 2022-11-02,27+ Weeks,missing-as-zero,2.9906
@@ -375,3 +379,7 @@ time,series,variant,value
 2026-09-02,15-26 Weeks,missing-as-zero,1.5403
 2026-09-02,27+ Weeks,missing-as-zero,3.6483
 2026-09-02,5-14 Weeks,missing-as-zero,2.3048
+2026-10-02,<5 Weeks,missing-as-zero,2.3582
+2026-10-02,15-26 Weeks,missing-as-zero,1.5876
+2026-10-02,27+ Weeks,missing-as-zero,3.2287
+2026-10-02,5-14 Weeks,missing-as-zero,2.2023
