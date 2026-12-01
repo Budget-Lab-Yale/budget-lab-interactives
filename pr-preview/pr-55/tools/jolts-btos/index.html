@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JOLTS &amp; BTOS: AI Adoption and Labor Turnover &mdash; The Budget Lab at Yale</title>
+  <meta name="description" content="AI adoption (BTOS) alongside hiring and separation rates (JOLTS), by sector. An interactive tool from The Budget Lab at Yale." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../../assets/style-guide/fonts.css">
+  <link rel="stylesheet" href="../../assets/style-guide/colors.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    if (window.self !== window.top) document.documentElement.classList.add('iframed');
+  </script>
+</head>
+<body>
+  <div class="tracker-shell">
+    <header class="tracker-header">
+      <h1 class="tracker-title">JOLTS &amp; BTOS: AI Adoption and Labor Turnover</h1>
+      <a class="tracker-logo-link" href="https://budgetlab.yale.edu/" target="_blank" rel="noopener" aria-label="The Budget Lab at Yale">
+        <img class="tracker-logo" src="../../assets/logo.svg" alt="The Budget Lab at Yale" />
+      </a>
+    </header>
+
+    <main class="jb-main">
+      <div class="jb-figure-mount" id="fig-btos-adoption"></div>
+      <div class="jb-figure-mount" id="fig-btos-adoption-size"></div>
+      <div class="jb-figure-mount" id="fig-jolts-hires"></div>
+      <div class="jb-figure-mount" id="fig-jolts-fires"></div>
+      <div class="jb-figure-mount" id="fig-hires-scatter"></div>
+      <div class="jb-figure-mount" id="fig-fires-scatter"></div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+  <script src="../../embed/v1/iframeResizer.contentWindow.min.js"></script>
+</body>
+</html>
