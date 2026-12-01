@@ -1,7 +1,7 @@
 {
   "data_base_url": "./data/",
   "release": {
-    "updated": "October 14, 2026",
+    "updated": "December 1, 2026",
     "version": "1.0"
   },
   "tabs": [
@@ -9,7 +9,7 @@
       "id": "current-update",
       "label": "Current Update",
       "description": "Summary of the most significant findings in the current data release.",
-      "body_html": "<h2>Current Update</h2>\n<p class=\"current-update-date\">October 14, 2026</p>\n<p>The Budget Lab's labor market analysis, updated to incorporate September 2026 CPS microdata, does not provide clear evidence of labor market disruption associated with AI. Churn across occupations and comparisons of employment and wages between AI-exposed and comparable unexposed workers are not consistent with any large-scale disruption to date.</p>\n<p>However, the growth in unemployment of AI-exposed workers has tended to be elevated relative to growth for comparable unexposed workers since late 2022, and this is the case in the third quarter of 2026. These estimates are volatile and should be interpreted cautiously, particularly as they are not accompanied by other indications of labor market impacts.</p>\n<p>Of course, these findings may change as new data become available. The Budget Lab plans to continue monitoring AI-relevant trends to assess how job impacts might change.</p>\n<h2>Introduction</h2>\n<p>This interactive tool contains The Budget Lab's ongoing analysis of potential AI impacts on the labor market. Major categories of analysis can be accessed by clicking tabs towards the top of the page with the following names: Occupational churn, AI metrics, and Comparisons of AI-exposed and unexposed workers. After selecting one of those tabs, users should note the options listed on the left-hand sidebar. Those options generate different views of the data: for example, occupational churn (i.e., dissimilarity) can be tracked for the entire labor force or for specific industries. </p>\n<p>Detailed descriptions of the analysis can be found in the Budget Lab documents that introduce each. Occupational churn, AI-exposure rates of the unemployed, and related analysis can be found in <a href=\"https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs\">Gimbel et al. (2025)</a>. Details of AI exposure metrics are discussed in <a href=\"https://budgetlab.yale.edu/research/labor-market-ai-exposure-what-do-we-know\">Gimbel, Kendall, and Kulsakdinun (2026)</a>. The synthetic differences-in-differences analysis of AI-exposed and unexposed workers is introduced in <a href=\"https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market\">Gimbel, Kendall, and Nunn (2026)</a>. </p>\n<h2>AI-Exposure Metrics and Crosswalks</h2>\n<p>The Budget Lab makes use of a collection of AI-exposure metrics which must be mapped to occupation codes. The crosswalked data are available in the data download linked in the sidebar. More detail about their construction can be found in <a href=\"https://budgetlab.yale.edu/research/labor-market-ai-exposure-what-do-we-know\">Gimbel, Kendall, and Kulsakdinun (2026)</a>. Exposure metrics are made available by <a href=\"https://github.com/AIOE-Data/AIOE\">Felten, Raj, and Seamans (2021)</a>, <a href=\"https://github.com/openai/GPTs-are-GPTs\">Eloundou et al. (2023)</a>, <a href=\"https://artificialminushuman.com/\">Eisfeldt et al. (2023)</a>, and <a href=\"https://github.com/microsoft/working-with-ai\">Tomlinson et al. (2025)</a>. Usage data are made available by <a href=\"https://www.anthropic.com/research/economic-index-march-2026-report\">Massenkoff et al. (2026)</a>. Occupation-level data are available at both the SOC and CPS code levels. </p>"
+      "body_html": "<h2>Current Update</h2>\n<p class=\"current-update-date\">December 1, 2026</p>\n<p>The Budget Lab's labor market analysis, updated to incorporate October 2026 CPS microdata, does not provide clear evidence of labor market disruption associated with AI. Churn across occupations and comparisons of employment and wages between AI-exposed and comparable unexposed workers are not consistent with any large-scale disruption to date.</p>\n<p>Because firm-level adoption data are useful for understanding context for assessing labor market effects of AI, The Budget Lab now tracks selected estimates from AI-related questions in the BTOS. These estimates replace AI lab-sourced data on usage that were previously available on the tracker, but which can now be found in accessible, comprehensive forms <a href=\"https://www.anthropic.com/economic-index\">elsewhere</a>.</p>\n<p>Of course, these findings may change as new data become available. The Budget Lab plans to continue monitoring AI-relevant trends to assess how job impacts might change.</p>\n<h2>Introduction</h2>\n<p>This interactive tool contains The Budget Lab's ongoing analysis of potential AI impacts on the labor market. Major categories of analysis can be accessed by clicking tabs towards the top of the page with the following names: Occupational churn, Comparisons of AI-exposed and unexposed workers, and AI adoption by firms. After selecting one of those tabs, users should note the options listed on the left-hand sidebar. Those options generate different views of the data: for example, occupational churn (i.e., dissimilarity) can be tracked for the entire labor force or for specific industries. </p>\n<p>Detailed descriptions of the analysis can be found in the Budget Lab documents that introduce each. Occupational churn, AI-exposure rates of the unemployed, and related analysis can be found in <a href=\"https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs\">Gimbel et al. (2025)</a>. Details of AI exposure metrics are discussed in <a href=\"https://budgetlab.yale.edu/research/labor-market-ai-exposure-what-do-we-know\">Gimbel, Kendall, and Kulsakdinun (2026)</a>. The synthetic differences-in-differences analysis of AI-exposed and unexposed workers is introduced in <a href=\"https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market\">Gimbel, Kendall, and Nunn (2026)</a>. </p>\n<h2>AI-Exposure Metrics and Crosswalks</h2>\n<p>The Budget Lab makes use of a collection of AI-exposure metrics which must be mapped to occupation codes. The crosswalked data are available in the data download linked in the sidebar. More detail about their construction can be found in <a href=\"https://budgetlab.yale.edu/research/labor-market-ai-exposure-what-do-we-know\">Gimbel, Kendall, and Kulsakdinun (2026)</a>. Exposure metrics are made available by <a href=\"https://github.com/AIOE-Data/AIOE\">Felten, Raj, and Seamans (2021)</a>, <a href=\"https://github.com/openai/GPTs-are-GPTs\">Eloundou et al. (2023)</a>, <a href=\"https://artificialminushuman.com/\">Eisfeldt et al. (2023)</a>, and <a href=\"https://github.com/microsoft/working-with-ai\">Tomlinson et al. (2025)</a>. Usage data are made available by <a href=\"https://www.anthropic.com/research/economic-index-march-2026-report\">Massenkoff et al. (2026)</a>. Occupation-level data are available at both the SOC and CPS code levels. </p>"
     },
     {
       "id": "occupational-churn",
@@ -331,6 +331,7 @@
     {
       "id": "ai-metrics",
       "label": "AI Metrics",
+      "hidden": true,
       "description": "Estimates of how AI exposure or usage in the labor market are changing over time. Updated monthly.",
       "figureDefaults": {
         "yAxisPolicy": {
@@ -823,6 +824,1027 @@
           "tab": "comparisons",
           "figureNum": 3,
           "description_html": "<p>The first panel shows the average log unemployment rate of AI-exposed and synthetic AI-unexposed occupations over time, with the vertical dashed line corresponding to the late 2022 introduction of modern large-language models. The second panel shows the difference in exposed and synthetic unexposed outcomes, along with confidence intervals for those point estimates. Estimates are generated using synthetic differences-in-differences.</p>"
+        }
+      ]
+    },
+    {
+      "id": "firm-ai-adoption",
+      "label": "Firm AI Adoption",
+      "description": "Comparison of hiring and firing rates for businesses and their associated AI adoption. Updated quarterly.",
+      "figureDefaults": {
+        "xAxisType": "quarterly",
+        "units": "%"
+      },
+      "figures": [
+        {
+          "short_label": "AI Adoption by Industry",
+          "charts": [
+            {
+              "chartType": "line",
+              "title": "BTOS adoption rate overall and by industry — {sector}",
+              "source": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); Authors' calculations.",
+              "note": "Respondents indicating that they don’t know whether they have used AI are omitted from the calculation. The vertical dashed line denotes a change in questionnaire wording that increased measured adoption.",
+              "xAxisPolicy": {
+                "markers": [
+                  {
+                    "x": "2025Q4",
+                    "label": "Question change",
+                    "showLabel": true,
+                    "color": "#999999",
+                    "strokeWidth": 1.5
+                  }
+                ]
+              },
+              "yAxisPolicy": {
+                "min": 0,
+                "max": 60,
+                "tickCount": 5,
+                "autoWiden": {
+                  "step": 10
+                }
+              },
+              "series_order": [
+                "10",
+                "11",
+                "21",
+                "22",
+                "23",
+                "31",
+                "42",
+                "44",
+                "48",
+                "51",
+                "52",
+                "53",
+                "54",
+                "55",
+                "56",
+                "61",
+                "62",
+                "71",
+                "72",
+                "81"
+              ],
+              "series_colors": {
+                "10": "black",
+                "11": "#0072B2",
+                "21": "#E69F00",
+                "22": "#8856BF",
+                "23": "#2A8B3A",
+                "31": "#B8302C",
+                "42": "#CC79A7",
+                "44": "#7A5230",
+                "48": "#3934b2",
+                "51": "#b25e34",
+                "52": "#34b283",
+                "53": "#a834b2",
+                "54": "#97b234",
+                "55": "#3473b2",
+                "56": "#b2344e",
+                "61": "#34b23e",
+                "62": "#6334b2",
+                "71": "#b28834",
+                "72": "#34b2ad",
+                "81": "#b23492"
+              },
+              "series_styles": {
+                "10": {
+                  "bold": true
+                }
+              },
+              "series_labels": {
+                "10": "Overall",
+                "11": "Agriculture, forestry, fishing and hunting",
+                "21": "Mining, quarrying, and oil and gas extraction",
+                "22": "Utilities",
+                "23": "Construction",
+                "31": "Manufacturing (31–33)",
+                "42": "Wholesale trade",
+                "44": "Retail trade (44–45)",
+                "48": "Transportation and warehousing (48–49)",
+                "51": "Information",
+                "52": "Finance and insurance",
+                "53": "Real estate and rental and leasing",
+                "54": "Professional, scientific, and technical services",
+                "55": "Management of companies and enterprises",
+                "56": "Administrative and support and waste management and remediation services",
+                "61": "Educational services",
+                "62": "Health care and social assistance",
+                "71": "Arts, entertainment, and recreation",
+                "72": "Accommodation and food services",
+                "81": "Other services (except public administration)"
+              },
+              "data": "firm-ai-adoption/ai-adoption-by-industry/data.csv",
+              "selectors": [
+                {
+                  "id": "sector",
+                  "kind": "single",
+                  "ui": "title-inline",
+                  "default": "all",
+                  "options": [
+                    {
+                      "id": "all",
+                      "label": "All sectors"
+                    },
+                    {
+                      "id": "11",
+                      "label": "Agriculture, forestry, fishing and hunting",
+                      "color": "#0072B2"
+                    },
+                    {
+                      "id": "21",
+                      "label": "Mining, quarrying, and oil and gas extraction",
+                      "color": "#E69F00"
+                    },
+                    {
+                      "id": "22",
+                      "label": "Utilities",
+                      "color": "#8856BF"
+                    },
+                    {
+                      "id": "23",
+                      "label": "Construction",
+                      "color": "#2A8B3A"
+                    },
+                    {
+                      "id": "31",
+                      "label": "Manufacturing (31–33)",
+                      "color": "#B8302C"
+                    },
+                    {
+                      "id": "42",
+                      "label": "Wholesale trade",
+                      "color": "#CC79A7"
+                    },
+                    {
+                      "id": "44",
+                      "label": "Retail trade (44–45)",
+                      "color": "#7A5230"
+                    },
+                    {
+                      "id": "48",
+                      "label": "Transportation and warehousing (48–49)",
+                      "color": "#3934b2"
+                    },
+                    {
+                      "id": "51",
+                      "label": "Information",
+                      "color": "#b25e34"
+                    },
+                    {
+                      "id": "52",
+                      "label": "Finance and insurance",
+                      "color": "#34b283"
+                    },
+                    {
+                      "id": "53",
+                      "label": "Real estate and rental and leasing",
+                      "color": "#a834b2"
+                    },
+                    {
+                      "id": "54",
+                      "label": "Professional, scientific, and technical services",
+                      "color": "#97b234"
+                    },
+                    {
+                      "id": "55",
+                      "label": "Management of companies and enterprises",
+                      "color": "#3473b2"
+                    },
+                    {
+                      "id": "56",
+                      "label": "Administrative and support and waste management and remediation services",
+                      "color": "#b2344e"
+                    },
+                    {
+                      "id": "61",
+                      "label": "Educational services",
+                      "color": "#34b23e"
+                    },
+                    {
+                      "id": "62",
+                      "label": "Health care and social assistance",
+                      "color": "#6334b2"
+                    },
+                    {
+                      "id": "71",
+                      "label": "Arts, entertainment, and recreation",
+                      "color": "#b28834"
+                    },
+                    {
+                      "id": "72",
+                      "label": "Accommodation and food services",
+                      "color": "#34b2ad"
+                    },
+                    {
+                      "id": "81",
+                      "label": "Other services (except public administration)",
+                      "color": "#b23492"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "ai-adoption-by-industry",
+          "tab": "firm-ai-adoption",
+          "figureNum": 1,
+          "description_html": ""
+        },
+        {
+          "short_label": "AI Adoption by Firm Size",
+          "charts": [
+            {
+              "chartType": "line",
+              "title": "AI adoption rate by firm size — {empsize}",
+              "source": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages (QCEW); Authors' calculations.",
+              "note": "Respondents indicating that they don’t know whether they have used AI are omitted from the calculation. The vertical dashed line denotes a change in questionnaire wording that increased measured adoption. Overall is an employment-weighted average of the size-class rates, weighted by QCEW first-quarter private employment by establishment size; size classes are by number of employees at the firm.",
+              "xAxisPolicy": {
+                "markers": [
+                  {
+                    "x": "2025Q4",
+                    "label": "Question change",
+                    "showLabel": true,
+                    "color": "#999999",
+                    "strokeWidth": 1.5
+                  }
+                ]
+              },
+              "yAxisPolicy": {
+                "min": 0,
+                "max": 60,
+                "tickCount": 5,
+                "autoWiden": {
+                  "step": 10
+                }
+              },
+              "series_order": [
+                "10",
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "series_colors": {
+                "10": "black",
+                "A": "#64B9FC",
+                "B": "#49A3E6",
+                "C": "#308DCF",
+                "D": "#0F77B8",
+                "E": "#0062A1",
+                "F": "#004E8B",
+                "G": "#003A75"
+              },
+              "series_styles": {
+                "10": {
+                  "bold": true
+                }
+              },
+              "series_labels": {
+                "10": "Overall (employment-weighted)",
+                "A": "1 to 4 employees",
+                "B": "5 to 9 employees",
+                "C": "10 to 19 employees",
+                "D": "20 to 49 employees",
+                "E": "50 to 99 employees",
+                "F": "100 to 249 employees",
+                "G": "250 or more employees"
+              },
+              "data": "firm-ai-adoption/ai-adoption-by-firm-size/data.csv",
+              "selectors": [
+                {
+                  "id": "empsize",
+                  "kind": "single",
+                  "ui": "title-inline",
+                  "default": "all",
+                  "options": [
+                    {
+                      "id": "all",
+                      "label": "All size classes"
+                    },
+                    {
+                      "id": "A",
+                      "label": "1 to 4 employees",
+                      "color": "#64B9FC"
+                    },
+                    {
+                      "id": "B",
+                      "label": "5 to 9 employees",
+                      "color": "#49A3E6"
+                    },
+                    {
+                      "id": "C",
+                      "label": "10 to 19 employees",
+                      "color": "#308DCF"
+                    },
+                    {
+                      "id": "D",
+                      "label": "20 to 49 employees",
+                      "color": "#0F77B8"
+                    },
+                    {
+                      "id": "E",
+                      "label": "50 to 99 employees",
+                      "color": "#0062A1"
+                    },
+                    {
+                      "id": "F",
+                      "label": "100 to 249 employees",
+                      "color": "#004E8B"
+                    },
+                    {
+                      "id": "G",
+                      "label": "250 or more employees",
+                      "color": "#003A75"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "ai-adoption-by-firm-size",
+          "tab": "firm-ai-adoption",
+          "figureNum": 2,
+          "description_html": ""
+        },
+        {
+          "short_label": "Hire Rate",
+          "charts": [
+            {
+              "chartType": "line",
+              "title": "JOLTS hire rate overall and by industry — {sector}",
+              "source": "U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS).",
+              "yAxisPolicy": {
+                "min": 0,
+                "max": 10,
+                "tickCount": 5,
+                "autoWiden": {
+                  "step": 2
+                }
+              },
+              "series_order": [
+                "10",
+                "11",
+                "23",
+                "30",
+                "42",
+                "44",
+                "48",
+                "51",
+                "52",
+                "53",
+                "54",
+                "61",
+                "62",
+                "71",
+                "72",
+                "81"
+              ],
+              "series_colors": {
+                "10": "black",
+                "11": "#E69F00",
+                "23": "#2A8B3A",
+                "30": "#B8302C",
+                "42": "#CC79A7",
+                "44": "#7A5230",
+                "48": "#3934b2",
+                "51": "#b25e34",
+                "52": "#34b283",
+                "53": "#a834b2",
+                "54": "#97b234",
+                "61": "#34b23e",
+                "62": "#6334b2",
+                "71": "#b28834",
+                "72": "#34b2ad",
+                "81": "#b23492"
+              },
+              "series_styles": {
+                "10": {
+                  "bold": true
+                }
+              },
+              "series_labels": {
+                "10": "Total private",
+                "11": "Mining and logging",
+                "23": "Construction",
+                "30": "Manufacturing",
+                "42": "Wholesale trade",
+                "44": "Retail trade",
+                "48": "Transportation, warehousing, and utilities",
+                "51": "Information",
+                "52": "Finance and insurance",
+                "53": "Real estate and rental and leasing",
+                "54": "Professional and business services",
+                "61": "Private educational services",
+                "62": "Health care and social assistance",
+                "71": "Arts, entertainment, and recreation",
+                "72": "Accommodation and food services",
+                "81": "Other services"
+              },
+              "data": "firm-ai-adoption/hire-rate-by-industry/data.csv",
+              "selectors": [
+                {
+                  "id": "sector",
+                  "kind": "single",
+                  "ui": "title-inline",
+                  "default": "all",
+                  "options": [
+                    {
+                      "id": "all",
+                      "label": "All sectors"
+                    },
+                    {
+                      "id": "11",
+                      "label": "Mining and logging",
+                      "color": "#E69F00"
+                    },
+                    {
+                      "id": "23",
+                      "label": "Construction",
+                      "color": "#2A8B3A"
+                    },
+                    {
+                      "id": "30",
+                      "label": "Manufacturing",
+                      "color": "#B8302C"
+                    },
+                    {
+                      "id": "42",
+                      "label": "Wholesale trade",
+                      "color": "#CC79A7"
+                    },
+                    {
+                      "id": "44",
+                      "label": "Retail trade",
+                      "color": "#7A5230"
+                    },
+                    {
+                      "id": "48",
+                      "label": "Transportation, warehousing, and utilities",
+                      "color": "#3934b2"
+                    },
+                    {
+                      "id": "51",
+                      "label": "Information",
+                      "color": "#b25e34"
+                    },
+                    {
+                      "id": "52",
+                      "label": "Finance and insurance",
+                      "color": "#34b283"
+                    },
+                    {
+                      "id": "53",
+                      "label": "Real estate and rental and leasing",
+                      "color": "#a834b2"
+                    },
+                    {
+                      "id": "54",
+                      "label": "Professional and business services",
+                      "color": "#97b234"
+                    },
+                    {
+                      "id": "61",
+                      "label": "Private educational services",
+                      "color": "#34b23e"
+                    },
+                    {
+                      "id": "62",
+                      "label": "Health care and social assistance",
+                      "color": "#6334b2"
+                    },
+                    {
+                      "id": "71",
+                      "label": "Arts, entertainment, and recreation",
+                      "color": "#b28834"
+                    },
+                    {
+                      "id": "72",
+                      "label": "Accommodation and food services",
+                      "color": "#34b2ad"
+                    },
+                    {
+                      "id": "81",
+                      "label": "Other services",
+                      "color": "#b23492"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "hire-rate-by-industry",
+          "tab": "firm-ai-adoption",
+          "figureNum": 3,
+          "description_html": ""
+        },
+        {
+          "short_label": "Layoff Rate",
+          "charts": [
+            {
+              "chartType": "line",
+              "title": "JOLTS layoff rate overall and by industry — {sector}",
+              "source": "U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS).",
+              "yAxisPolicy": {
+                "min": 0,
+                "max": 5,
+                "tickCount": 5,
+                "autoWiden": {
+                  "step": 1
+                }
+              },
+              "series_order": [
+                "10",
+                "11",
+                "23",
+                "30",
+                "42",
+                "44",
+                "48",
+                "51",
+                "52",
+                "53",
+                "54",
+                "61",
+                "62",
+                "71",
+                "72",
+                "81"
+              ],
+              "series_colors": {
+                "10": "black",
+                "11": "#E69F00",
+                "23": "#2A8B3A",
+                "30": "#B8302C",
+                "42": "#CC79A7",
+                "44": "#7A5230",
+                "48": "#3934b2",
+                "51": "#b25e34",
+                "52": "#34b283",
+                "53": "#a834b2",
+                "54": "#97b234",
+                "61": "#34b23e",
+                "62": "#6334b2",
+                "71": "#b28834",
+                "72": "#34b2ad",
+                "81": "#b23492"
+              },
+              "series_styles": {
+                "10": {
+                  "bold": true
+                }
+              },
+              "series_labels": {
+                "10": "Total private",
+                "11": "Mining and logging",
+                "23": "Construction",
+                "30": "Manufacturing",
+                "42": "Wholesale trade",
+                "44": "Retail trade",
+                "48": "Transportation, warehousing, and utilities",
+                "51": "Information",
+                "52": "Finance and insurance",
+                "53": "Real estate and rental and leasing",
+                "54": "Professional and business services",
+                "61": "Private educational services",
+                "62": "Health care and social assistance",
+                "71": "Arts, entertainment, and recreation",
+                "72": "Accommodation and food services",
+                "81": "Other services"
+              },
+              "data": "firm-ai-adoption/layoff-rate-by-industry/data.csv",
+              "selectors": [
+                {
+                  "id": "sector",
+                  "kind": "single",
+                  "ui": "title-inline",
+                  "default": "all",
+                  "options": [
+                    {
+                      "id": "all",
+                      "label": "All sectors"
+                    },
+                    {
+                      "id": "11",
+                      "label": "Mining and logging",
+                      "color": "#E69F00"
+                    },
+                    {
+                      "id": "23",
+                      "label": "Construction",
+                      "color": "#2A8B3A"
+                    },
+                    {
+                      "id": "30",
+                      "label": "Manufacturing",
+                      "color": "#B8302C"
+                    },
+                    {
+                      "id": "42",
+                      "label": "Wholesale trade",
+                      "color": "#CC79A7"
+                    },
+                    {
+                      "id": "44",
+                      "label": "Retail trade",
+                      "color": "#7A5230"
+                    },
+                    {
+                      "id": "48",
+                      "label": "Transportation, warehousing, and utilities",
+                      "color": "#3934b2"
+                    },
+                    {
+                      "id": "51",
+                      "label": "Information",
+                      "color": "#b25e34"
+                    },
+                    {
+                      "id": "52",
+                      "label": "Finance and insurance",
+                      "color": "#34b283"
+                    },
+                    {
+                      "id": "53",
+                      "label": "Real estate and rental and leasing",
+                      "color": "#a834b2"
+                    },
+                    {
+                      "id": "54",
+                      "label": "Professional and business services",
+                      "color": "#97b234"
+                    },
+                    {
+                      "id": "61",
+                      "label": "Private educational services",
+                      "color": "#34b23e"
+                    },
+                    {
+                      "id": "62",
+                      "label": "Health care and social assistance",
+                      "color": "#6334b2"
+                    },
+                    {
+                      "id": "71",
+                      "label": "Arts, entertainment, and recreation",
+                      "color": "#b28834"
+                    },
+                    {
+                      "id": "72",
+                      "label": "Accommodation and food services",
+                      "color": "#34b2ad"
+                    },
+                    {
+                      "id": "81",
+                      "label": "Other services",
+                      "color": "#b23492"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "layoff-rate-by-industry",
+          "tab": "firm-ai-adoption",
+          "figureNum": 4,
+          "description_html": ""
+        },
+        {
+          "short_label": "Hires vs. AI Adoption",
+          "charts": [
+            {
+              "chartType": "scatter",
+              "title": "Hires rate vs. AI adoption — {sector}",
+              "subtitle": "Vertical is hiring rate (level) and horizontal is AI adoption, each point is an industry-quarter",
+              "source": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS); Authors' calculations.",
+              "x_axis_title": "Share using AI (quarterly mean)",
+              "y_axis_title": "Hires rate (quarterly mean)",
+              "xAxisPolicy": {
+                "min": 0,
+                "max": 60,
+                "tickCount": 5
+              },
+              "yAxisPolicy": {
+                "min": 1,
+                "max": 8,
+                "tickCount": 5
+              },
+              "series_order": [
+                "11",
+                "23",
+                "30",
+                "42",
+                "44",
+                "48",
+                "51",
+                "52",
+                "53",
+                "54",
+                "61",
+                "62",
+                "71",
+                "72",
+                "81",
+                "10"
+              ],
+              "series_colors": {
+                "10": "black",
+                "11": "#E69F00",
+                "23": "#2A8B3A",
+                "30": "#B8302C",
+                "42": "#CC79A7",
+                "44": "#7A5230",
+                "48": "#3934b2",
+                "51": "#b25e34",
+                "52": "#34b283",
+                "53": "#a834b2",
+                "54": "#97b234",
+                "61": "#34b23e",
+                "62": "#6334b2",
+                "71": "#b28834",
+                "72": "#34b2ad",
+                "81": "#b23492"
+              },
+              "series_labels": {
+                "10": "Overall",
+                "11": "Mining and logging",
+                "23": "Construction",
+                "30": "Manufacturing",
+                "42": "Wholesale trade",
+                "44": "Retail trade",
+                "48": "Transportation, warehousing, and utilities",
+                "51": "Information",
+                "52": "Finance and insurance",
+                "53": "Real estate and rental and leasing",
+                "54": "Professional and business services",
+                "61": "Private educational services",
+                "62": "Health care and social assistance",
+                "71": "Arts, entertainment, and recreation",
+                "72": "Accommodation and food services",
+                "81": "Other services"
+              },
+              "data": "firm-ai-adoption/hires-vs-ai-adoption/data.csv",
+              "selectors": [
+                {
+                  "id": "sector",
+                  "kind": "single",
+                  "ui": "title-inline",
+                  "default": "11",
+                  "options": [
+                    {
+                      "id": "11",
+                      "label": "Mining and logging",
+                      "color": "#E69F00"
+                    },
+                    {
+                      "id": "23",
+                      "label": "Construction",
+                      "color": "#2A8B3A"
+                    },
+                    {
+                      "id": "30",
+                      "label": "Manufacturing",
+                      "color": "#B8302C"
+                    },
+                    {
+                      "id": "42",
+                      "label": "Wholesale trade",
+                      "color": "#CC79A7"
+                    },
+                    {
+                      "id": "44",
+                      "label": "Retail trade",
+                      "color": "#7A5230"
+                    },
+                    {
+                      "id": "48",
+                      "label": "Transportation, warehousing, and utilities",
+                      "color": "#3934b2"
+                    },
+                    {
+                      "id": "51",
+                      "label": "Information",
+                      "color": "#b25e34"
+                    },
+                    {
+                      "id": "52",
+                      "label": "Finance and insurance",
+                      "color": "#34b283"
+                    },
+                    {
+                      "id": "53",
+                      "label": "Real estate and rental and leasing",
+                      "color": "#a834b2"
+                    },
+                    {
+                      "id": "54",
+                      "label": "Professional and business services",
+                      "color": "#97b234"
+                    },
+                    {
+                      "id": "61",
+                      "label": "Private educational services",
+                      "color": "#34b23e"
+                    },
+                    {
+                      "id": "62",
+                      "label": "Health care and social assistance",
+                      "color": "#6334b2"
+                    },
+                    {
+                      "id": "71",
+                      "label": "Arts, entertainment, and recreation",
+                      "color": "#b28834"
+                    },
+                    {
+                      "id": "72",
+                      "label": "Accommodation and food services",
+                      "color": "#34b2ad"
+                    },
+                    {
+                      "id": "81",
+                      "label": "Other services",
+                      "color": "#b23492"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "hires-vs-ai-adoption",
+          "tab": "firm-ai-adoption",
+          "figureNum": 5,
+          "description_html": ""
+        },
+        {
+          "short_label": "Layoffs vs. AI Adoption",
+          "charts": [
+            {
+              "chartType": "scatter",
+              "title": "Layoffs rate vs. AI adoption — {sector}",
+              "subtitle": "Vertical is layoffs rate (level) and horizontal is AI adoption, each point is an industry-quarter",
+              "source": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS); Authors' calculations.",
+              "x_axis_title": "Share using AI (quarterly mean)",
+              "y_axis_title": "Layoffs rate (quarterly mean)",
+              "xAxisPolicy": {
+                "min": 0,
+                "max": 60,
+                "tickCount": 5
+              },
+              "yAxisPolicy": {
+                "min": 0,
+                "max": 5,
+                "tickCount": 5
+              },
+              "series_order": [
+                "11",
+                "23",
+                "30",
+                "42",
+                "44",
+                "48",
+                "51",
+                "52",
+                "53",
+                "54",
+                "61",
+                "62",
+                "71",
+                "72",
+                "81",
+                "10"
+              ],
+              "series_colors": {
+                "10": "black",
+                "11": "#E69F00",
+                "23": "#2A8B3A",
+                "30": "#B8302C",
+                "42": "#CC79A7",
+                "44": "#7A5230",
+                "48": "#3934b2",
+                "51": "#b25e34",
+                "52": "#34b283",
+                "53": "#a834b2",
+                "54": "#97b234",
+                "61": "#34b23e",
+                "62": "#6334b2",
+                "71": "#b28834",
+                "72": "#34b2ad",
+                "81": "#b23492"
+              },
+              "series_labels": {
+                "10": "Overall",
+                "11": "Mining and logging",
+                "23": "Construction",
+                "30": "Manufacturing",
+                "42": "Wholesale trade",
+                "44": "Retail trade",
+                "48": "Transportation, warehousing, and utilities",
+                "51": "Information",
+                "52": "Finance and insurance",
+                "53": "Real estate and rental and leasing",
+                "54": "Professional and business services",
+                "61": "Private educational services",
+                "62": "Health care and social assistance",
+                "71": "Arts, entertainment, and recreation",
+                "72": "Accommodation and food services",
+                "81": "Other services"
+              },
+              "data": "firm-ai-adoption/layoffs-vs-ai-adoption/data.csv",
+              "selectors": [
+                {
+                  "id": "sector",
+                  "kind": "single",
+                  "ui": "title-inline",
+                  "default": "11",
+                  "options": [
+                    {
+                      "id": "11",
+                      "label": "Mining and logging",
+                      "color": "#E69F00"
+                    },
+                    {
+                      "id": "23",
+                      "label": "Construction",
+                      "color": "#2A8B3A"
+                    },
+                    {
+                      "id": "30",
+                      "label": "Manufacturing",
+                      "color": "#B8302C"
+                    },
+                    {
+                      "id": "42",
+                      "label": "Wholesale trade",
+                      "color": "#CC79A7"
+                    },
+                    {
+                      "id": "44",
+                      "label": "Retail trade",
+                      "color": "#7A5230"
+                    },
+                    {
+                      "id": "48",
+                      "label": "Transportation, warehousing, and utilities",
+                      "color": "#3934b2"
+                    },
+                    {
+                      "id": "51",
+                      "label": "Information",
+                      "color": "#b25e34"
+                    },
+                    {
+                      "id": "52",
+                      "label": "Finance and insurance",
+                      "color": "#34b283"
+                    },
+                    {
+                      "id": "53",
+                      "label": "Real estate and rental and leasing",
+                      "color": "#a834b2"
+                    },
+                    {
+                      "id": "54",
+                      "label": "Professional and business services",
+                      "color": "#97b234"
+                    },
+                    {
+                      "id": "61",
+                      "label": "Private educational services",
+                      "color": "#34b23e"
+                    },
+                    {
+                      "id": "62",
+                      "label": "Health care and social assistance",
+                      "color": "#6334b2"
+                    },
+                    {
+                      "id": "71",
+                      "label": "Arts, entertainment, and recreation",
+                      "color": "#b28834"
+                    },
+                    {
+                      "id": "72",
+                      "label": "Accommodation and food services",
+                      "color": "#34b2ad"
+                    },
+                    {
+                      "id": "81",
+                      "label": "Other services",
+                      "color": "#b23492"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "layoffs-vs-ai-adoption",
+          "tab": "firm-ai-adoption",
+          "figureNum": 6,
+          "description_html": ""
         }
       ]
     }
