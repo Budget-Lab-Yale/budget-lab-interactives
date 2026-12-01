@@ -46,6 +46,7 @@ time,series,value
 2026-07-02,Lowest Exposure Group,29.6296
 2026-08-02,Lowest Exposure Group,29.5812
 2026-09-02,Lowest Exposure Group,29.1314
+2026-10-02,Lowest Exposure Group,28.6604
 2022-11-02,Middle Exposure Group,45.8187
 2022-12-02,Middle Exposure Group,45.6886
 2023-01-02,Middle Exposure Group,45.5913
@@ -93,6 +94,7 @@ time,series,value
 2026-07-02,Middle Exposure Group,45.0296
 2026-08-02,Middle Exposure Group,45.0571
 2026-09-02,Middle Exposure Group,45.4141
+2026-10-02,Middle Exposure Group,45.8094
 2022-11-02,Highest Exposure Group,18.1557
 2022-12-02,Highest Exposure Group,18.3644
 2023-01-02,Highest Exposure Group,18.565
@@ -140,3 +142,4 @@ time,series,value
 2026-07-02,Highest Exposure Group,18.1604
 2026-08-02,Highest Exposure Group,18.2403
 2026-09-02,Highest Exposure Group,18.3266
+2026-10-02,Highest Exposure Group,18.3854

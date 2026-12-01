@@ -1,5 +1,5 @@
 release:
-  updated: October 14, 2026
+  updated: December 1, 2026
   version: '1.0'
 tabs:
 - id: current-update
@@ -63,6 +63,9 @@ tabs:
     - major-industries-historical
 - id: ai-metrics
   label: AI Metrics
+  # Hidden from the tab bar and Download All; still built and validated, and
+  # viewable directly at ?tab=ai-metrics. Delete this line to show it again.
+  hidden: true
   description: Estimates of how AI exposure or usage in the labor market are changing
     over time. Updated monthly.
   figureDefaults:
@@ -115,3 +118,17 @@ tabs:
   - employment-shares
   - real-hourly-wages
   - unemployment-rate
+- id: firm-ai-adoption
+  label: Firm AI Adoption
+  description: Comparison of hiring and firing rates for businesses and their associated AI adoption.
+    Updated quarterly.
+  figureDefaults:
+    xAxisType: quarterly
+    units: '%'
+  figures:
+  - ai-adoption-by-industry
+  - ai-adoption-by-firm-size
+  - hire-rate-by-industry
+  - layoff-rate-by-industry
+  - hires-vs-ai-adoption
+  - layoffs-vs-ai-adoption

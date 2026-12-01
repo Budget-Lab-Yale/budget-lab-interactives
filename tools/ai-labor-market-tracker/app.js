@@ -72,6 +72,7 @@ function setState(patch, opts = { rerender: true }) {
 // --- Manifest helpers -----------------------------------------------------
 
 function tabById(id) { return manifest.tabs.find(t => t.id === id); }
+function visibleTabs() { return manifest.tabs.filter(t => !t.hidden); }
 
 function defaultFigureForTab(tab) {
   if (tab.id === "current-update") return null;
@@ -196,7 +197,9 @@ function renderTabBar() {
   nav.innerHTML = "";
 
   // Desktop: a horizontal row of tab buttons (hidden ≤768px via CSS).
-  for (const tab of manifest.tabs) {
+  // Tabs marked `hidden` in tracker.yaml are left out of the tab bar (and
+  // the mobile menu below) but still open via a direct ?tab=<id> link.
+  for (const tab of visibleTabs()) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.role = "tab";
@@ -242,7 +245,7 @@ function renderTabBar() {
     setTimeout(() => document.addEventListener("click", onAway), 0);
   };
 
-  for (const tab of manifest.tabs) {
+  for (const tab of visibleTabs()) {
     const item = document.createElement("button");
     item.type = "button";
     item.setAttribute("role", "menuitem");
@@ -539,7 +542,7 @@ async function boot() {
   dataBase = manifest.data_base_url || "./data/";
 
   const initial = readState();
-  let tabId = initial.tab && tabById(initial.tab) ? initial.tab : manifest.tabs[0].id;
+  let tabId = initial.tab && tabById(initial.tab) ? initial.tab : visibleTabs()[0].id;
   let tab = tabById(tabId);
 
   let figureId = initial.figure;

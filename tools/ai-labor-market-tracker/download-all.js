@@ -28,7 +28,9 @@ function flattenDataPath(p) {
 // Unique CSV paths referenced by the manifest (SDID a/b charts share a file).
 function collectPaths(manifest) {
   const seen = new Set();
-  for (const tab of manifest.tabs || []) {
+  // Hidden tabs (tracker.yaml `hidden: true`) aren't part of the published
+  // output, so their data stays out of the zip.
+  for (const tab of (manifest.tabs || []).filter(t => !t.hidden)) {
     for (const fig of tab.figures || []) {
       for (const chart of fig.charts || []) {
         if (chart.data) seen.add(chart.data);
@@ -41,7 +43,7 @@ function collectPaths(manifest) {
 // path → { tab, name, source } for the first figure that uses each CSV.
 function datasetInfo(manifest) {
   const map = new Map();
-  for (const tab of manifest.tabs || []) {
+  for (const tab of (manifest.tabs || []).filter(t => !t.hidden)) {
     for (const fig of tab.figures || []) {
       for (const chart of fig.charts || []) {
         if (!chart.data || map.has(chart.data)) continue;

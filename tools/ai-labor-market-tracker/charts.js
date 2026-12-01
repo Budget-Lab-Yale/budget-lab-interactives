@@ -48,7 +48,7 @@ function escapeHtml(s) {
   }[c]));
 }
 
-function buildCard(parent, { title, subtitle }) {
+function buildCard(parent, { title, subtitle, yAxisTitle }) {
   const card = document.createElement("div");
   card.className = "figure-card";
   if (title) {
@@ -73,7 +73,19 @@ function buildCard(parent, { title, subtitle }) {
   // below it keep wrapping normally to the card width.
   const canvasScroll = document.createElement("div");
   canvasScroll.className = "figure-canvas-scroll";
-  card.appendChild(canvasScroll);
+  // Scatter charts have a real numeric y-axis, so they get a rotated
+  // y-axis-title column beside the canvas.
+  if (yAxisTitle) {
+    const body = document.createElement("div");
+    body.className = "figure-scatter-body";
+    const yTitle = document.createElement("div");
+    yTitle.className = "figure-y-axis-title";
+    yTitle.textContent = yAxisTitle;
+    body.append(yTitle, canvasScroll);
+    card.appendChild(body);
+  } else {
+    card.appendChild(canvasScroll);
+  }
 
   const canvas = document.createElement("div");
   canvas.className = "figure-canvas";
@@ -508,6 +520,8 @@ function makeXAdapter(xType, xAxisPolicy) {
 // to draw the legend and x-axis title. `width` defaults to Plot's own default
 // (live path); the exporter passes an explicit publishable width.
 
+const BOLD_STROKE_WIDTH = 3;
+
 export function buildLineChart(rows, chart, { width, height, marginRight, accentColor } = {}) {
   const xType = chart.xAxisType;
   if (!xType) throw new Error("No xAxisType.");
@@ -626,18 +640,33 @@ export function buildLineChart(rows, chart, { width, height, marginRight, accent
       strokeDasharray: (m.style || "dashed") === "dashed" ? "3 2" : null,
       strokeWidth: m.strokeWidth || 1,
     }));
+    // Optional text label at the top of the plot, just left of the line
+    // (e.g. "Question change"). Off by default so existing markers that
+    // carry a label for reference only (SDID "Treatment") don't change.
+    if (m.showLabel && m.label) {
+      marks.push(Plot.text([{ x: mx, label: m.label }], {
+        x: "x", text: "label",
+        frameAnchor: "top", textAnchor: "end", dx: -5, dy: 2,
+        fill: TBL.color.muted, fontSize: TBL.size.annotation,
+      }));
+    }
   }
 
   // Group series into dashed vs solid so each group can be a single
   // Plot.line call (z: "series"). Dashed group is drawn first so the
   // solid lines paint over them when their paths cross (matches the
   // original SDID-levels look).
+  // A `bold` series (e.g. an overall/total line among many sector lines)
+  // is drawn last and thicker, so it sits on top of the others.
   const dashedNames = new Set();
+  const boldNames = new Set();
   for (const [s, st] of Object.entries(chart.series_styles || {})) {
     if (st?.dashed) dashedNames.add(s);
+    else if (st?.bold) boldNames.add(s);
   }
   const dashedData = dataInScope.filter(r => dashedNames.has(r.series));
-  const solidData  = dataInScope.filter(r => !dashedNames.has(r.series));
+  const solidData  = dataInScope.filter(r => !dashedNames.has(r.series) && !boldNames.has(r.series));
+  const boldData   = dataInScope.filter(r => boldNames.has(r.series));
   if (dashedData.length) {
     marks.push(Plot.line(dashedData, {
       x: adapter.xField, y: "_y", z: "series", stroke: "series",
@@ -650,6 +679,13 @@ export function buildLineChart(rows, chart, { width, height, marginRight, accent
     marks.push(Plot.line(solidData, {
       x: adapter.xField, y: "_y", z: "series", stroke: "series",
       strokeWidth: TBL.strokeWidth.solid,
+      defined: r => Number.isFinite(r._y),
+    }));
+  }
+  if (boldData.length) {
+    marks.push(Plot.line(boldData, {
+      x: adapter.xField, y: "_y", z: "series", stroke: "series",
+      strokeWidth: BOLD_STROKE_WIDTH,
       defined: r => Number.isFinite(r._y),
     }));
   }
@@ -686,6 +722,7 @@ export function buildLineChart(rows, chart, { width, height, marginRight, accent
   const groupOrders = [];
   if (dashedData.length) groupOrders.push(encounterOrder(dashedData));
   if (solidData.length)  groupOrders.push(encounterOrder(solidData));
+  if (boldData.length)   groupOrders.push(encounterOrder(boldData));
   svg.querySelectorAll('g[aria-label="line"]').forEach((g, gi) => {
     const order = groupOrders[gi];
     if (!order) return;
@@ -834,6 +871,154 @@ function createChartController({ canvas, canvasScroll, legendSlot, rows, chart, 
     canvasScroll.removeEventListener("scroll", onScroll);
     currentOverlay?._ro?.disconnect();
   };
+}
+
+// ---------------------------------------------------------------------------
+// buildScatterChart — chartType: scatter. One dot per CSV row: `x` column on
+// the x-axis, `value` on the y-axis, `time` (YYYYQ#) used only as the dot's
+// hover label. Both axes are numeric; their domains come from xAxisPolicy /
+// yAxisPolicy (min/max/includeZero/tickCount), so a figure can hold its axes
+// fixed while a title-inline selector swaps the data.
+
+function formatQuarterLabel(t) {
+  const m = /^(\d{4})Q(\d)$/.exec(String(t));
+  return m ? `Q${m[2]} ${m[1]}` : String(t ?? "");
+}
+
+export function buildScatterChart(rows, chart, { width, height } = {}) {
+  const seriesField = chart.series_field || "series";
+  const data = rows
+    .map(r => ({
+      series: r[seriesField], time: r.time,
+      x: r.x === "" || r.x == null ? NaN : +r.x,
+      y: r.value === "" || r.value == null ? NaN : +r.value,
+    }))
+    .filter(r => Number.isFinite(r.x) && Number.isFinite(r.y));
+  if (!data.length) throw new Error("No data.");
+
+  const seriesNames = chart.series_order && chart.series_order.length
+    ? chart.series_order.filter(s => data.some(r => r.series === s))
+    : uniqueSeries(data);
+  const seriesSet = new Set(seriesNames);
+  const dataInScope = data.filter(r => seriesSet.has(r.series));
+  const colors = buildColorMap(seriesNames, chart.series_colors);
+  const units = chart.units ?? "";
+
+  const axis = (vals, policy = {}) => computeYAxis(vals, {
+    includeZero: policy.includeZero === true,
+    domain: (policy.min != null && policy.max != null) ? [policy.min, policy.max] : null,
+    tickCount: policy.tickCount ?? 5,
+  });
+  const { domain: xDomain, ticks: xTicks } = axis(dataInScope.map(r => r.x), chart.xAxisPolicy);
+  const { domain: yDomain, ticks: yTicks } = axis(dataInScope.map(r => r.y), chart.yAxisPolicy);
+  const fmtX = makeTickFormatter(xTicks, units);
+  const fmtY = makeTickFormatter(yTicks, units);
+
+  const marginRight = 16;
+  const marks = [];
+  marks.push(...gridAndYLabels(yTicks, { yTickFormat: fmtY, marginRight }));
+  marks.push(Plot.gridX(xTicks, { stroke: TBL.color.gridline, strokeWidth: 1 }));
+  marks.push(Plot.text(xTicks, {
+    x: d => d, text: fmtX,
+    frameAnchor: "bottom", dy: 12, textAnchor: "middle",
+    fill: TBL.color.axis, fontSize: TBL.size.axis, fontWeight: 500,
+  }));
+
+  const seriesLabels = chart.series_labels || {};
+  const labelFor = name => seriesLabels[name] || name;
+  // Paint in reverse series order so the first-listed series sits on top.
+  for (const name of [...seriesNames].reverse()) {
+    marks.push(Plot.dot(dataInScope.filter(r => r.series === name), {
+      x: "x", y: "y", r: 5.5,
+      fill: colors.get(name), fillOpacity: 0.85, stroke: "none",
+      title: r => `${labelFor(name)}, ${formatQuarterLabel(r.time)}\n${fmtX(r.x)} / ${fmtY(r.y)}`,
+    }));
+  }
+
+  const plotOpts = {
+    ...tblPlotDefaults({
+      marginBottom: 30, marginRight,
+      ...(height != null ? { height } : {}),
+    }),
+    ...(width ? { width } : {}),
+    x: { label: null, axis: null, domain: xDomain },
+    y: { label: null, axis: null, grid: false, domain: yDomain },
+    marks,
+  };
+  const svg = Plot.plot(plotOpts);
+
+  return {
+    svg,
+    legendItems: seriesNames.map(name => ({
+      series: name, label: labelFor(name), color: colors.get(name), dot: true,
+    })),
+    xAxisTitle: chart.x_axis_title || null,
+    yAxisTitle: chart.y_axis_title || null,
+    dataInScope,
+  };
+}
+
+// Static legend (round swatches matching the dots; nothing to hover-dim).
+function renderDotLegend(slot, items) {
+  const legend = document.createElement("div");
+  legend.className = "tbl-legend";
+  for (const { label, color } of items) {
+    const item = document.createElement("span");
+    item.className = "tbl-legend-item is-static";
+    const swatch = document.createElement("span");
+    swatch.className = "tbl-legend-swatch is-dot";
+    swatch.style.background = color;
+    const text = document.createElement("span");
+    text.textContent = label;
+    item.append(swatch, text);
+    legend.appendChild(item);
+  }
+  slot.replaceChildren(legend);
+}
+
+const SCATTER_MIN_WIDTH = 480;
+
+function createScatterController({ canvas, canvasScroll, legendSlot, rows, chart }) {
+  let lastWidth = -1;
+  let xTitleAdded = false;
+  const draw = (availWidth) => {
+    const target = Math.max(SCATTER_MIN_WIDTH, Math.round(availWidth));
+    if (target === lastWidth) return;
+    lastWidth = target;
+    let built;
+    try {
+      built = buildScatterChart(rows, chart, { width: target, height: FIXED_CHART_HEIGHT });
+    } catch (e) {
+      canvas.innerHTML = `<div class="figure-error">${escapeHtml(e.message)}</div>`;
+      return;
+    }
+    canvas.replaceChildren(built.svg);
+    if (!xTitleAdded) { appendXAxisTitle(canvas, built.xAxisTitle); xTitleAdded = true; }
+    renderDotLegend(legendSlot, built.legendItems);
+  };
+  draw(canvasScroll.clientWidth || SCATTER_MIN_WIDTH);
+
+  let resizeRaf = null;
+  const ro = new ResizeObserver(() => {
+    if (resizeRaf !== null) return;
+    resizeRaf = requestAnimationFrame(() => {
+      resizeRaf = null;
+      draw(canvasScroll.clientWidth);
+    });
+  });
+  ro.observe(canvasScroll);
+  return () => {
+    ro.disconnect();
+    if (resizeRaf !== null) cancelAnimationFrame(resizeRaf);
+  };
+}
+
+// Chart-type dispatch for callers that only need the built SVG + legend
+// metadata (the PNG exporter).
+export function buildChart(rows, chart, opts = {}) {
+  return chart.chartType === "scatter"
+    ? buildScatterChart(rows, chart, opts)
+    : buildLineChart(rows, chart, opts);
 }
 
 // ---------------------------------------------------------------------------
@@ -995,9 +1180,11 @@ export async function renderFigure(mount, ctx) {
     );
 
     const isLastChart = i === figure.charts.length - 1;
+    const isScatter = chart.chartType === "scatter";
     const { card, canvas, canvasScroll, legendSlot } = buildCard(mount, {
       title: inlineSel ? null : (chart.title || ""),
       subtitle: chart.subtitle,
+      yAxisTitle: isScatter ? (chart.y_axis_title || " ") : null,
     });
 
     if (inlineSel) {
@@ -1020,10 +1207,12 @@ export async function renderFigure(mount, ctx) {
     let rows = [];
     try {
       rows = await loadChartData(chart, ctx);
-      figureControllers.push(createChartController({
-        canvas, canvasScroll, legendSlot, rows, chart,
-        accentColor: activeSelectorColor(chart, toggles),
-      }));
+      figureControllers.push(isScatter
+        ? createScatterController({ canvas, canvasScroll, legendSlot, rows, chart })
+        : createChartController({
+            canvas, canvasScroll, legendSlot, rows, chart,
+            accentColor: activeSelectorColor(chart, toggles),
+          }));
     } catch (e) {
       canvasError(canvas, e);
     }

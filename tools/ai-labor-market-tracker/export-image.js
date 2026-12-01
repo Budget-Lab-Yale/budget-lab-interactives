@@ -8,7 +8,7 @@
  * foreignObject (Safari-safe), no external resources (canvas never taints).
  * =========================================================================== */
 
-import { buildLineChart, pickActiveVariant, activeSelectorColor } from "./charts.js";
+import { buildChart, pickActiveVariant, activeSelectorColor } from "./charts.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const XLINK_NS = "http://www.w3.org/1999/xlink";
@@ -136,7 +136,9 @@ function drawLegend(root, items, firstBaseline) {
     const itemW = SW + GAP + measureText(item.label, legendFont);
     if (x > MARGIN && x + itemW > MARGIN + INNER_W) { x = MARGIN; y += ROW_H; }
     const cy = y - 4;
-    if (item.dashed) {
+    if (item.dot) {
+      root.appendChild(svgEl("circle", { cx: x + SW / 2, cy, r: 5, fill: item.color }));
+    } else if (item.dashed) {
       root.appendChild(svgEl("line", { x1: x, y1: cy, x2: x + SW, y2: cy,
         stroke: item.color, "stroke-width": 2, "stroke-dasharray": "5 3" }));
     } else {
@@ -153,9 +155,13 @@ function drawLegend(root, items, firstBaseline) {
 // after the chrome so the whole figure fills the 4:3 frame. Returns
 // { svg, width, height }.
 function buildExportSvg(chart, rows, ctx, fontFace, logoUrl) {
-  const meta = buildLineChart(rows, chart, { width: INNER_W });
+  const meta = buildChart(rows, chart, { width: INNER_W });
   const legendItems = meta.legendItems || [];
   const xAxisTitle = meta.xAxisTitle || "";
+  // Scatter charts carry a rotated y-axis title in a narrow column left of
+  // the chart; line charts don't, and keep the full content width.
+  const yAxisTitle = meta.yAxisTitle || "";
+  const Y_TITLE_W = yAxisTitle ? 20 : 0;
 
   const title = resolveTitle(chart, ctx.toggles);
   const subtitle = chart.subtitle || "";
@@ -204,13 +210,20 @@ function buildExportSvg(chart, rows, ctx, fontFace, logoUrl) {
 
   // Chart, sized to fill. Gridlines reach both content edges via the chart's
   // own insetLeft/insetRight, so left/right padding is symmetric.
-  const { svg: chartSvg } = buildLineChart(rows, chart,
-    { width: INNER_W, height: chartHeight, accentColor: activeSelectorColor(chart, ctx.toggles) });
-  chartSvg.setAttribute("x", MARGIN);
+  const chartW = INNER_W - Y_TITLE_W;
+  const { svg: chartSvg } = buildChart(rows, chart,
+    { width: chartW, height: chartHeight, accentColor: activeSelectorColor(chart, ctx.toggles) });
+  chartSvg.setAttribute("x", MARGIN + Y_TITLE_W);
   chartSvg.setAttribute("y", chartTop);
-  chartSvg.setAttribute("width", INNER_W);
+  chartSvg.setAttribute("width", chartW);
   chartSvg.setAttribute("height", chartHeight);
   root.appendChild(chartSvg);
+  if (yAxisTitle) {
+    const cx = MARGIN + 6, cy = chartTop + chartHeight / 2;
+    const t = textEl(cx, cy, yAxisTitle, { size: 12, weight: W_BODY, fill: AXIS, anchor: "middle" });
+    t.setAttribute("transform", `rotate(-90 ${cx} ${cy})`);
+    root.appendChild(t);
+  }
 
   // --- bottom chrome: x-axis title, note, source ---
   let by = chartTop + chartHeight;
