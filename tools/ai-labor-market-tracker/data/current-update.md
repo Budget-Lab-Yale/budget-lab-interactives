@@ -2,9 +2,7 @@
 
 {date: updated}
 
-The Budget Lab's labor market analysis, updated to incorporate October 2026 CPS microdata, does not provide clear evidence of labor market disruption associated with AI. Churn across occupations and comparisons of employment and wages between AI-exposed and comparable unexposed workers are not consistent with any large-scale disruption to date.
-
-Because firm-level adoption data are useful for understanding context for assessing labor market effects of AI, The Budget Lab now tracks selected estimates from AI-related questions in the BTOS. These estimates replace AI lab-sourced data on usage that were previously available on the tracker, but which can now be found in accessible, comprehensive forms <a href="https://www.anthropic.com/economic-index">elsewhere</a>.
+The Budget Lab's labor market analysis, updated to incorporate November 2026 CPS microdata, does not provide clear evidence of labor market disruption associated with AI. Churn across occupations and comparisons of employment and wages between AI-exposed and comparable unexposed workers are not consistent with any large-scale disruption to date.
 
 Of course, these findings may change as new data become available. The Budget Lab plans to continue monitoring AI-relevant trends to assess how job impacts might change.
 

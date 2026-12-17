@@ -47,7 +47,7 @@ time,industry,series,variant,value
 45,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,9.530509
 46,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,9.683804
 47,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,9.630382
-48,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
+48,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,9.991785
 49,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
 50,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
 51,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
@@ -69,6 +69,7 @@ time,industry,series,variant,value
 67,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
 68,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
 69,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
+70,natural-resources-and-mining,Baseline Nov 2022 (AI),indexed,
 0,natural-resources-and-mining,Baseline Jan 2021,indexed,0.0
 1,natural-resources-and-mining,Baseline Jan 2021,indexed,1.472572
 2,natural-resources-and-mining,Baseline Jan 2021,indexed,2.431731
@@ -139,6 +140,7 @@ time,industry,series,variant,value
 67,natural-resources-and-mining,Baseline Jan 2021,indexed,9.59012
 68,natural-resources-and-mining,Baseline Jan 2021,indexed,9.839567
 69,natural-resources-and-mining,Baseline Jan 2021,indexed,9.809473
+70,natural-resources-and-mining,Baseline Jan 2021,indexed,9.868801
 0,natural-resources-and-mining,Baseline Jan 2022,indexed,0.0
 1,natural-resources-and-mining,Baseline Jan 2022,indexed,1.299659
 2,natural-resources-and-mining,Baseline Jan 2022,indexed,2.425859
@@ -197,7 +199,7 @@ time,industry,series,variant,value
 55,natural-resources-and-mining,Baseline Jan 2022,indexed,10.239683
 56,natural-resources-and-mining,Baseline Jan 2022,indexed,10.339738
 57,natural-resources-and-mining,Baseline Jan 2022,indexed,10.338336
-58,natural-resources-and-mining,Baseline Jan 2022,indexed,
+58,natural-resources-and-mining,Baseline Jan 2022,indexed,10.220469
 59,natural-resources-and-mining,Baseline Jan 2022,indexed,
 60,natural-resources-and-mining,Baseline Jan 2022,indexed,
 61,natural-resources-and-mining,Baseline Jan 2022,indexed,
@@ -209,6 +211,7 @@ time,industry,series,variant,value
 67,natural-resources-and-mining,Baseline Jan 2022,indexed,
 68,natural-resources-and-mining,Baseline Jan 2022,indexed,
 69,natural-resources-and-mining,Baseline Jan 2022,indexed,
+70,natural-resources-and-mining,Baseline Jan 2022,indexed,
 0,natural-resources-and-mining,Baseline Jul 2022,indexed,0.0
 1,natural-resources-and-mining,Baseline Jul 2022,indexed,1.420177
 2,natural-resources-and-mining,Baseline Jul 2022,indexed,2.584976
@@ -261,7 +264,7 @@ time,industry,series,variant,value
 49,natural-resources-and-mining,Baseline Jul 2022,indexed,9.404385
 50,natural-resources-and-mining,Baseline Jul 2022,indexed,9.41451
 51,natural-resources-and-mining,Baseline Jul 2022,indexed,9.434805
-52,natural-resources-and-mining,Baseline Jul 2022,indexed,
+52,natural-resources-and-mining,Baseline Jul 2022,indexed,9.408425
 53,natural-resources-and-mining,Baseline Jul 2022,indexed,
 54,natural-resources-and-mining,Baseline Jul 2022,indexed,
 55,natural-resources-and-mining,Baseline Jul 2022,indexed,
@@ -279,6 +282,7 @@ time,industry,series,variant,value
 67,natural-resources-and-mining,Baseline Jul 2022,indexed,
 68,natural-resources-and-mining,Baseline Jul 2022,indexed,
 69,natural-resources-and-mining,Baseline Jul 2022,indexed,
+70,natural-resources-and-mining,Baseline Jul 2022,indexed,
 2022-01-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,7.835675
 2022-02-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,7.978879
 2022-03-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,7.412763
@@ -337,6 +341,7 @@ time,industry,series,variant,value
 2026-08-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,9.445559
 2026-09-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,9.359126
 2026-10-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,9.639923
+2026-11-02,natural-resources-and-mining,12-Month Rolling Baseline,rolling,9.077472
 0,construction,Baseline Nov 2022 (AI),indexed,0.0
 1,construction,Baseline Nov 2022 (AI),indexed,0.828379
 2,construction,Baseline Nov 2022 (AI),indexed,1.518836
@@ -385,7 +390,7 @@ time,industry,series,variant,value
 45,construction,Baseline Nov 2022 (AI),indexed,9.034902
 46,construction,Baseline Nov 2022 (AI),indexed,8.967776
 47,construction,Baseline Nov 2022 (AI),indexed,8.854633
-48,construction,Baseline Nov 2022 (AI),indexed,
+48,construction,Baseline Nov 2022 (AI),indexed,9.015695
 49,construction,Baseline Nov 2022 (AI),indexed,
 50,construction,Baseline Nov 2022 (AI),indexed,
 51,construction,Baseline Nov 2022 (AI),indexed,
@@ -407,6 +412,7 @@ time,industry,series,variant,value
 67,construction,Baseline Nov 2022 (AI),indexed,
 68,construction,Baseline Nov 2022 (AI),indexed,
 69,construction,Baseline Nov 2022 (AI),indexed,
+70,construction,Baseline Nov 2022 (AI),indexed,
 0,construction,Baseline Jan 2021,indexed,0.0
 1,construction,Baseline Jan 2021,indexed,1.060834
 2,construction,Baseline Jan 2021,indexed,1.610231
@@ -477,6 +483,7 @@ time,industry,series,variant,value
 67,construction,Baseline Jan 2021,indexed,8.327771
 68,construction,Baseline Jan 2021,indexed,8.385566
 69,construction,Baseline Jan 2021,indexed,8.273924
+70,construction,Baseline Jan 2021,indexed,8.191665
 0,construction,Baseline Jan 2022,indexed,0.0
 1,construction,Baseline Jan 2022,indexed,0.761039
 2,construction,Baseline Jan 2022,indexed,1.360985
@@ -535,7 +542,7 @@ time,industry,series,variant,value
 55,construction,Baseline Jan 2022,indexed,9.222148
 56,construction,Baseline Jan 2022,indexed,9.314932
 57,construction,Baseline Jan 2022,indexed,9.24517
-58,construction,Baseline Jan 2022,indexed,
+58,construction,Baseline Jan 2022,indexed,9.448542
 59,construction,Baseline Jan 2022,indexed,
 60,construction,Baseline Jan 2022,indexed,
 61,construction,Baseline Jan 2022,indexed,
@@ -547,6 +554,7 @@ time,industry,series,variant,value
 67,construction,Baseline Jan 2022,indexed,
 68,construction,Baseline Jan 2022,indexed,
 69,construction,Baseline Jan 2022,indexed,
+70,construction,Baseline Jan 2022,indexed,
 0,construction,Baseline Jul 2022,indexed,0.0
 1,construction,Baseline Jul 2022,indexed,0.804277
 2,construction,Baseline Jul 2022,indexed,1.444218
@@ -599,7 +607,7 @@ time,industry,series,variant,value
 49,construction,Baseline Jul 2022,indexed,9.21197
 50,construction,Baseline Jul 2022,indexed,9.144109
 51,construction,Baseline Jul 2022,indexed,9.073417
-52,construction,Baseline Jul 2022,indexed,
+52,construction,Baseline Jul 2022,indexed,9.194149
 53,construction,Baseline Jul 2022,indexed,
 54,construction,Baseline Jul 2022,indexed,
 55,construction,Baseline Jul 2022,indexed,
@@ -617,6 +625,7 @@ time,industry,series,variant,value
 67,construction,Baseline Jul 2022,indexed,
 68,construction,Baseline Jul 2022,indexed,
 69,construction,Baseline Jul 2022,indexed,
+70,construction,Baseline Jul 2022,indexed,
 2022-01-02,construction,12-Month Rolling Baseline,rolling,5.463851
 2022-02-02,construction,12-Month Rolling Baseline,rolling,5.55685
 2022-03-02,construction,12-Month Rolling Baseline,rolling,5.373646
@@ -675,6 +684,7 @@ time,industry,series,variant,value
 2026-08-02,construction,12-Month Rolling Baseline,rolling,5.652506
 2026-09-02,construction,12-Month Rolling Baseline,rolling,5.757689
 2026-10-02,construction,12-Month Rolling Baseline,rolling,5.755979
+2026-11-02,construction,12-Month Rolling Baseline,rolling,5.883398
 0,manufacturing,Baseline Nov 2022 (AI),indexed,0.0
 1,manufacturing,Baseline Nov 2022 (AI),indexed,1.018469
 2,manufacturing,Baseline Nov 2022 (AI),indexed,1.759104
@@ -723,7 +733,7 @@ time,industry,series,variant,value
 45,manufacturing,Baseline Nov 2022 (AI),indexed,9.145726
 46,manufacturing,Baseline Nov 2022 (AI),indexed,9.181914
 47,manufacturing,Baseline Nov 2022 (AI),indexed,9.099727
-48,manufacturing,Baseline Nov 2022 (AI),indexed,
+48,manufacturing,Baseline Nov 2022 (AI),indexed,8.990319
 49,manufacturing,Baseline Nov 2022 (AI),indexed,
 50,manufacturing,Baseline Nov 2022 (AI),indexed,
 51,manufacturing,Baseline Nov 2022 (AI),indexed,
@@ -745,6 +755,7 @@ time,industry,series,variant,value
 67,manufacturing,Baseline Nov 2022 (AI),indexed,
 68,manufacturing,Baseline Nov 2022 (AI),indexed,
 69,manufacturing,Baseline Nov 2022 (AI),indexed,
+70,manufacturing,Baseline Nov 2022 (AI),indexed,
 0,manufacturing,Baseline Jan 2021,indexed,0.0
 1,manufacturing,Baseline Jan 2021,indexed,0.957141
 2,manufacturing,Baseline Jan 2021,indexed,1.762341
@@ -815,6 +826,7 @@ time,industry,series,variant,value
 67,manufacturing,Baseline Jan 2021,indexed,9.256136
 68,manufacturing,Baseline Jan 2021,indexed,9.225301
 69,manufacturing,Baseline Jan 2021,indexed,9.283463
+70,manufacturing,Baseline Jan 2021,indexed,9.434512
 0,manufacturing,Baseline Jan 2022,indexed,0.0
 1,manufacturing,Baseline Jan 2022,indexed,1.020151
 2,manufacturing,Baseline Jan 2022,indexed,1.736778
@@ -873,7 +885,7 @@ time,industry,series,variant,value
 55,manufacturing,Baseline Jan 2022,indexed,9.509461
 56,manufacturing,Baseline Jan 2022,indexed,9.576664
 57,manufacturing,Baseline Jan 2022,indexed,9.571324
-58,manufacturing,Baseline Jan 2022,indexed,
+58,manufacturing,Baseline Jan 2022,indexed,9.674561
 59,manufacturing,Baseline Jan 2022,indexed,
 60,manufacturing,Baseline Jan 2022,indexed,
 61,manufacturing,Baseline Jan 2022,indexed,
@@ -885,6 +897,7 @@ time,industry,series,variant,value
 67,manufacturing,Baseline Jan 2022,indexed,
 68,manufacturing,Baseline Jan 2022,indexed,
 69,manufacturing,Baseline Jan 2022,indexed,
+70,manufacturing,Baseline Jan 2022,indexed,
 0,manufacturing,Baseline Jul 2022,indexed,0.0
 1,manufacturing,Baseline Jul 2022,indexed,1.093502
 2,manufacturing,Baseline Jul 2022,indexed,1.9082
@@ -937,7 +950,7 @@ time,industry,series,variant,value
 49,manufacturing,Baseline Jul 2022,indexed,8.875304
 50,manufacturing,Baseline Jul 2022,indexed,8.890978
 51,manufacturing,Baseline Jul 2022,indexed,8.824875
-52,manufacturing,Baseline Jul 2022,indexed,
+52,manufacturing,Baseline Jul 2022,indexed,8.914111
 53,manufacturing,Baseline Jul 2022,indexed,
 54,manufacturing,Baseline Jul 2022,indexed,
 55,manufacturing,Baseline Jul 2022,indexed,
@@ -955,6 +968,7 @@ time,industry,series,variant,value
 67,manufacturing,Baseline Jul 2022,indexed,
 68,manufacturing,Baseline Jul 2022,indexed,
 69,manufacturing,Baseline Jul 2022,indexed,
+70,manufacturing,Baseline Jul 2022,indexed,
 2022-01-02,manufacturing,12-Month Rolling Baseline,rolling,6.368782
 2022-02-02,manufacturing,12-Month Rolling Baseline,rolling,6.088124
 2022-03-02,manufacturing,12-Month Rolling Baseline,rolling,5.666694
@@ -1013,6 +1027,7 @@ time,industry,series,variant,value
 2026-08-02,manufacturing,12-Month Rolling Baseline,rolling,7.144269
 2026-09-02,manufacturing,12-Month Rolling Baseline,rolling,7.07377
 2026-10-02,manufacturing,12-Month Rolling Baseline,rolling,7.110377
+2026-11-02,manufacturing,12-Month Rolling Baseline,rolling,6.739576
 0,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,0.0
 1,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,0.785798
 2,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,1.305592
@@ -1061,7 +1076,7 @@ time,industry,series,variant,value
 45,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,6.780432
 46,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,6.850562
 47,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,6.750148
-48,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
+48,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,6.751947
 49,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
 50,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
 51,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
@@ -1083,6 +1098,7 @@ time,industry,series,variant,value
 67,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
 68,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
 69,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
+70,trade-transportation-and-utilities,Baseline Nov 2022 (AI),indexed,
 0,trade-transportation-and-utilities,Baseline Jan 2021,indexed,0.0
 1,trade-transportation-and-utilities,Baseline Jan 2021,indexed,0.726007
 2,trade-transportation-and-utilities,Baseline Jan 2021,indexed,1.437051
@@ -1153,6 +1169,7 @@ time,industry,series,variant,value
 67,trade-transportation-and-utilities,Baseline Jan 2021,indexed,8.847683
 68,trade-transportation-and-utilities,Baseline Jan 2021,indexed,8.828749
 69,trade-transportation-and-utilities,Baseline Jan 2021,indexed,8.762967
+70,trade-transportation-and-utilities,Baseline Jan 2021,indexed,8.836598
 0,trade-transportation-and-utilities,Baseline Jan 2022,indexed,0.0
 1,trade-transportation-and-utilities,Baseline Jan 2022,indexed,0.736067
 2,trade-transportation-and-utilities,Baseline Jan 2022,indexed,1.353078
@@ -1211,7 +1228,7 @@ time,industry,series,variant,value
 55,trade-transportation-and-utilities,Baseline Jan 2022,indexed,7.96169
 56,trade-transportation-and-utilities,Baseline Jan 2022,indexed,8.064798
 57,trade-transportation-and-utilities,Baseline Jan 2022,indexed,7.988657
-58,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
+58,trade-transportation-and-utilities,Baseline Jan 2022,indexed,8.048115
 59,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
 60,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
 61,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
@@ -1223,6 +1240,7 @@ time,industry,series,variant,value
 67,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
 68,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
 69,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
+70,trade-transportation-and-utilities,Baseline Jan 2022,indexed,
 0,trade-transportation-and-utilities,Baseline Jul 2022,indexed,0.0
 1,trade-transportation-and-utilities,Baseline Jul 2022,indexed,0.665508
 2,trade-transportation-and-utilities,Baseline Jul 2022,indexed,1.19653
@@ -1275,7 +1293,7 @@ time,industry,series,variant,value
 49,trade-transportation-and-utilities,Baseline Jul 2022,indexed,7.42585
 50,trade-transportation-and-utilities,Baseline Jul 2022,indexed,7.50877
 51,trade-transportation-and-utilities,Baseline Jul 2022,indexed,7.45518
-52,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
+52,trade-transportation-and-utilities,Baseline Jul 2022,indexed,7.477833
 53,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
 54,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
 55,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
@@ -1293,6 +1311,7 @@ time,industry,series,variant,value
 67,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
 68,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
 69,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
+70,trade-transportation-and-utilities,Baseline Jul 2022,indexed,
 2022-01-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.668676
 2022-02-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.574266
 2022-03-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.522208
@@ -1351,6 +1370,7 @@ time,industry,series,variant,value
 2026-08-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.559355
 2026-09-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.672467
 2026-10-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.635576
+2026-11-02,trade-transportation-and-utilities,12-Month Rolling Baseline,rolling,5.508039
 0,information,Baseline Nov 2022 (AI),indexed,0.0
 1,information,Baseline Nov 2022 (AI),indexed,1.913316
 2,information,Baseline Nov 2022 (AI),indexed,3.452663
@@ -1399,7 +1419,7 @@ time,industry,series,variant,value
 45,information,Baseline Nov 2022 (AI),indexed,13.774214
 46,information,Baseline Nov 2022 (AI),indexed,14.092374
 47,information,Baseline Nov 2022 (AI),indexed,14.269659
-48,information,Baseline Nov 2022 (AI),indexed,
+48,information,Baseline Nov 2022 (AI),indexed,14.58894
 49,information,Baseline Nov 2022 (AI),indexed,
 50,information,Baseline Nov 2022 (AI),indexed,
 51,information,Baseline Nov 2022 (AI),indexed,
@@ -1421,6 +1441,7 @@ time,industry,series,variant,value
 67,information,Baseline Nov 2022 (AI),indexed,
 68,information,Baseline Nov 2022 (AI),indexed,
 69,information,Baseline Nov 2022 (AI),indexed,
+70,information,Baseline Nov 2022 (AI),indexed,
 0,information,Baseline Jan 2021,indexed,0.0
 1,information,Baseline Jan 2021,indexed,1.863284
 2,information,Baseline Jan 2021,indexed,3.493852
@@ -1491,6 +1512,7 @@ time,industry,series,variant,value
 67,information,Baseline Jan 2021,indexed,13.789592
 68,information,Baseline Jan 2021,indexed,14.187987
 69,information,Baseline Jan 2021,indexed,14.090055
+70,information,Baseline Jan 2021,indexed,14.19948
 0,information,Baseline Jan 2022,indexed,0.0
 1,information,Baseline Jan 2022,indexed,1.690303
 2,information,Baseline Jan 2022,indexed,2.848388
@@ -1549,7 +1571,7 @@ time,industry,series,variant,value
 55,information,Baseline Jan 2022,indexed,14.131774
 56,information,Baseline Jan 2022,indexed,14.310541
 57,information,Baseline Jan 2022,indexed,14.294466
-58,information,Baseline Jan 2022,indexed,
+58,information,Baseline Jan 2022,indexed,14.36936
 59,information,Baseline Jan 2022,indexed,
 60,information,Baseline Jan 2022,indexed,
 61,information,Baseline Jan 2022,indexed,
@@ -1561,6 +1583,7 @@ time,industry,series,variant,value
 67,information,Baseline Jan 2022,indexed,
 68,information,Baseline Jan 2022,indexed,
 69,information,Baseline Jan 2022,indexed,
+70,information,Baseline Jan 2022,indexed,
 0,information,Baseline Jul 2022,indexed,0.0
 1,information,Baseline Jul 2022,indexed,1.960074
 2,information,Baseline Jul 2022,indexed,3.243458
@@ -1613,7 +1636,7 @@ time,industry,series,variant,value
 49,information,Baseline Jul 2022,indexed,14.072093
 50,information,Baseline Jul 2022,indexed,14.266321
 51,information,Baseline Jul 2022,indexed,14.374227
-52,information,Baseline Jul 2022,indexed,
+52,information,Baseline Jul 2022,indexed,14.893419
 53,information,Baseline Jul 2022,indexed,
 54,information,Baseline Jul 2022,indexed,
 55,information,Baseline Jul 2022,indexed,
@@ -1631,6 +1654,7 @@ time,industry,series,variant,value
 67,information,Baseline Jul 2022,indexed,
 68,information,Baseline Jul 2022,indexed,
 69,information,Baseline Jul 2022,indexed,
+70,information,Baseline Jul 2022,indexed,
 2022-01-02,information,12-Month Rolling Baseline,rolling,10.368441
 2022-02-02,information,12-Month Rolling Baseline,rolling,9.928051
 2022-03-02,information,12-Month Rolling Baseline,rolling,10.102501
@@ -1689,6 +1713,7 @@ time,industry,series,variant,value
 2026-08-02,information,12-Month Rolling Baseline,rolling,12.682268
 2026-09-02,information,12-Month Rolling Baseline,rolling,12.863713
 2026-10-02,information,12-Month Rolling Baseline,rolling,12.794611
+2026-11-02,information,12-Month Rolling Baseline,rolling,12.367942
 0,financial-activities,Baseline Nov 2022 (AI),indexed,0.0
 1,financial-activities,Baseline Nov 2022 (AI),indexed,0.924442
 2,financial-activities,Baseline Nov 2022 (AI),indexed,1.740085
@@ -1737,7 +1762,7 @@ time,industry,series,variant,value
 45,financial-activities,Baseline Nov 2022 (AI),indexed,8.563979
 46,financial-activities,Baseline Nov 2022 (AI),indexed,8.781759
 47,financial-activities,Baseline Nov 2022 (AI),indexed,8.805793
-48,financial-activities,Baseline Nov 2022 (AI),indexed,
+48,financial-activities,Baseline Nov 2022 (AI),indexed,9.046284
 49,financial-activities,Baseline Nov 2022 (AI),indexed,
 50,financial-activities,Baseline Nov 2022 (AI),indexed,
 51,financial-activities,Baseline Nov 2022 (AI),indexed,
@@ -1759,6 +1784,7 @@ time,industry,series,variant,value
 67,financial-activities,Baseline Nov 2022 (AI),indexed,
 68,financial-activities,Baseline Nov 2022 (AI),indexed,
 69,financial-activities,Baseline Nov 2022 (AI),indexed,
+70,financial-activities,Baseline Nov 2022 (AI),indexed,
 0,financial-activities,Baseline Jan 2021,indexed,0.0
 1,financial-activities,Baseline Jan 2021,indexed,1.026433
 2,financial-activities,Baseline Jan 2021,indexed,1.74812
@@ -1829,6 +1855,7 @@ time,industry,series,variant,value
 67,financial-activities,Baseline Jan 2021,indexed,9.466181
 68,financial-activities,Baseline Jan 2021,indexed,9.603973
 69,financial-activities,Baseline Jan 2021,indexed,9.581672
+70,financial-activities,Baseline Jan 2021,indexed,9.772873
 0,financial-activities,Baseline Jan 2022,indexed,0.0
 1,financial-activities,Baseline Jan 2022,indexed,1.156115
 2,financial-activities,Baseline Jan 2022,indexed,1.97784
@@ -1887,7 +1914,7 @@ time,industry,series,variant,value
 55,financial-activities,Baseline Jan 2022,indexed,8.992515
 56,financial-activities,Baseline Jan 2022,indexed,9.321937
 57,financial-activities,Baseline Jan 2022,indexed,9.438323
-58,financial-activities,Baseline Jan 2022,indexed,
+58,financial-activities,Baseline Jan 2022,indexed,9.749056
 59,financial-activities,Baseline Jan 2022,indexed,
 60,financial-activities,Baseline Jan 2022,indexed,
 61,financial-activities,Baseline Jan 2022,indexed,
@@ -1899,6 +1926,7 @@ time,industry,series,variant,value
 67,financial-activities,Baseline Jan 2022,indexed,
 68,financial-activities,Baseline Jan 2022,indexed,
 69,financial-activities,Baseline Jan 2022,indexed,
+70,financial-activities,Baseline Jan 2022,indexed,
 0,financial-activities,Baseline Jul 2022,indexed,0.0
 1,financial-activities,Baseline Jul 2022,indexed,0.928183
 2,financial-activities,Baseline Jul 2022,indexed,1.644773
@@ -1951,7 +1979,7 @@ time,industry,series,variant,value
 49,financial-activities,Baseline Jul 2022,indexed,8.593278
 50,financial-activities,Baseline Jul 2022,indexed,8.890691
 51,financial-activities,Baseline Jul 2022,indexed,8.953442
-52,financial-activities,Baseline Jul 2022,indexed,
+52,financial-activities,Baseline Jul 2022,indexed,9.228021
 53,financial-activities,Baseline Jul 2022,indexed,
 54,financial-activities,Baseline Jul 2022,indexed,
 55,financial-activities,Baseline Jul 2022,indexed,
@@ -1969,6 +1997,7 @@ time,industry,series,variant,value
 67,financial-activities,Baseline Jul 2022,indexed,
 68,financial-activities,Baseline Jul 2022,indexed,
 69,financial-activities,Baseline Jul 2022,indexed,
+70,financial-activities,Baseline Jul 2022,indexed,
 2022-01-02,financial-activities,12-Month Rolling Baseline,rolling,6.397333
 2022-02-02,financial-activities,12-Month Rolling Baseline,rolling,6.583838
 2022-03-02,financial-activities,12-Month Rolling Baseline,rolling,6.367021
@@ -2027,6 +2056,7 @@ time,industry,series,variant,value
 2026-08-02,financial-activities,12-Month Rolling Baseline,rolling,6.455111
 2026-09-02,financial-activities,12-Month Rolling Baseline,rolling,6.670755
 2026-10-02,financial-activities,12-Month Rolling Baseline,rolling,6.773203
+2026-11-02,financial-activities,12-Month Rolling Baseline,rolling,6.833408
 0,professional-and-business-services,Baseline Nov 2022 (AI),indexed,0.0
 1,professional-and-business-services,Baseline Nov 2022 (AI),indexed,0.899573
 2,professional-and-business-services,Baseline Nov 2022 (AI),indexed,1.645671
@@ -2075,7 +2105,7 @@ time,industry,series,variant,value
 45,professional-and-business-services,Baseline Nov 2022 (AI),indexed,8.472097
 46,professional-and-business-services,Baseline Nov 2022 (AI),indexed,8.494763
 47,professional-and-business-services,Baseline Nov 2022 (AI),indexed,8.420846
-48,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
+48,professional-and-business-services,Baseline Nov 2022 (AI),indexed,8.384867
 49,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
 50,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
 51,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
@@ -2097,6 +2127,7 @@ time,industry,series,variant,value
 67,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
 68,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
 69,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
+70,professional-and-business-services,Baseline Nov 2022 (AI),indexed,
 0,professional-and-business-services,Baseline Jan 2021,indexed,0.0
 1,professional-and-business-services,Baseline Jan 2021,indexed,0.836449
 2,professional-and-business-services,Baseline Jan 2021,indexed,1.509832
@@ -2167,6 +2198,7 @@ time,industry,series,variant,value
 67,professional-and-business-services,Baseline Jan 2021,indexed,9.455866
 68,professional-and-business-services,Baseline Jan 2021,indexed,9.561418
 69,professional-and-business-services,Baseline Jan 2021,indexed,9.509722
+70,professional-and-business-services,Baseline Jan 2021,indexed,9.566334
 0,professional-and-business-services,Baseline Jan 2022,indexed,0.0
 1,professional-and-business-services,Baseline Jan 2022,indexed,0.873975
 2,professional-and-business-services,Baseline Jan 2022,indexed,1.499861
@@ -2225,7 +2257,7 @@ time,industry,series,variant,value
 55,professional-and-business-services,Baseline Jan 2022,indexed,8.738104
 56,professional-and-business-services,Baseline Jan 2022,indexed,8.817546
 57,professional-and-business-services,Baseline Jan 2022,indexed,8.713157
-58,professional-and-business-services,Baseline Jan 2022,indexed,
+58,professional-and-business-services,Baseline Jan 2022,indexed,8.660841
 59,professional-and-business-services,Baseline Jan 2022,indexed,
 60,professional-and-business-services,Baseline Jan 2022,indexed,
 61,professional-and-business-services,Baseline Jan 2022,indexed,
@@ -2237,6 +2269,7 @@ time,industry,series,variant,value
 67,professional-and-business-services,Baseline Jan 2022,indexed,
 68,professional-and-business-services,Baseline Jan 2022,indexed,
 69,professional-and-business-services,Baseline Jan 2022,indexed,
+70,professional-and-business-services,Baseline Jan 2022,indexed,
 0,professional-and-business-services,Baseline Jul 2022,indexed,0.0
 1,professional-and-business-services,Baseline Jul 2022,indexed,1.069229
 2,professional-and-business-services,Baseline Jul 2022,indexed,1.813475
@@ -2289,7 +2322,7 @@ time,industry,series,variant,value
 49,professional-and-business-services,Baseline Jul 2022,indexed,8.8059
 50,professional-and-business-services,Baseline Jul 2022,indexed,8.794161
 51,professional-and-business-services,Baseline Jul 2022,indexed,8.706823
-52,professional-and-business-services,Baseline Jul 2022,indexed,
+52,professional-and-business-services,Baseline Jul 2022,indexed,8.623498
 53,professional-and-business-services,Baseline Jul 2022,indexed,
 54,professional-and-business-services,Baseline Jul 2022,indexed,
 55,professional-and-business-services,Baseline Jul 2022,indexed,
@@ -2307,6 +2340,7 @@ time,industry,series,variant,value
 67,professional-and-business-services,Baseline Jul 2022,indexed,
 68,professional-and-business-services,Baseline Jul 2022,indexed,
 69,professional-and-business-services,Baseline Jul 2022,indexed,
+70,professional-and-business-services,Baseline Jul 2022,indexed,
 2022-01-02,professional-and-business-services,12-Month Rolling Baseline,rolling,6.339744
 2022-02-02,professional-and-business-services,12-Month Rolling Baseline,rolling,6.337304
 2022-03-02,professional-and-business-services,12-Month Rolling Baseline,rolling,6.191383
@@ -2365,6 +2399,7 @@ time,industry,series,variant,value
 2026-08-02,professional-and-business-services,12-Month Rolling Baseline,rolling,6.148844
 2026-09-02,professional-and-business-services,12-Month Rolling Baseline,rolling,6.012579
 2026-10-02,professional-and-business-services,12-Month Rolling Baseline,rolling,5.863039
+2026-11-02,professional-and-business-services,12-Month Rolling Baseline,rolling,5.518337
 0,education-and-health-services,Baseline Nov 2022 (AI),indexed,0.0
 1,education-and-health-services,Baseline Nov 2022 (AI),indexed,0.707047
 2,education-and-health-services,Baseline Nov 2022 (AI),indexed,1.274237
@@ -2413,7 +2448,7 @@ time,industry,series,variant,value
 45,education-and-health-services,Baseline Nov 2022 (AI),indexed,6.674324
 46,education-and-health-services,Baseline Nov 2022 (AI),indexed,6.763054
 47,education-and-health-services,Baseline Nov 2022 (AI),indexed,6.753203
-48,education-and-health-services,Baseline Nov 2022 (AI),indexed,
+48,education-and-health-services,Baseline Nov 2022 (AI),indexed,6.788448
 49,education-and-health-services,Baseline Nov 2022 (AI),indexed,
 50,education-and-health-services,Baseline Nov 2022 (AI),indexed,
 51,education-and-health-services,Baseline Nov 2022 (AI),indexed,
@@ -2435,6 +2470,7 @@ time,industry,series,variant,value
 67,education-and-health-services,Baseline Nov 2022 (AI),indexed,
 68,education-and-health-services,Baseline Nov 2022 (AI),indexed,
 69,education-and-health-services,Baseline Nov 2022 (AI),indexed,
+70,education-and-health-services,Baseline Nov 2022 (AI),indexed,
 0,education-and-health-services,Baseline Jan 2021,indexed,0.0
 1,education-and-health-services,Baseline Jan 2021,indexed,0.653061
 2,education-and-health-services,Baseline Jan 2021,indexed,1.205818
@@ -2505,6 +2541,7 @@ time,industry,series,variant,value
 67,education-and-health-services,Baseline Jan 2021,indexed,8.112995
 68,education-and-health-services,Baseline Jan 2021,indexed,8.182999
 69,education-and-health-services,Baseline Jan 2021,indexed,8.155211
+70,education-and-health-services,Baseline Jan 2021,indexed,8.184138
 0,education-and-health-services,Baseline Jan 2022,indexed,0.0
 1,education-and-health-services,Baseline Jan 2022,indexed,0.622292
 2,education-and-health-services,Baseline Jan 2022,indexed,1.095911
@@ -2563,7 +2600,7 @@ time,industry,series,variant,value
 55,education-and-health-services,Baseline Jan 2022,indexed,7.060813
 56,education-and-health-services,Baseline Jan 2022,indexed,7.250404
 57,education-and-health-services,Baseline Jan 2022,indexed,7.233599
-58,education-and-health-services,Baseline Jan 2022,indexed,
+58,education-and-health-services,Baseline Jan 2022,indexed,7.385442
 59,education-and-health-services,Baseline Jan 2022,indexed,
 60,education-and-health-services,Baseline Jan 2022,indexed,
 61,education-and-health-services,Baseline Jan 2022,indexed,
@@ -2575,6 +2612,7 @@ time,industry,series,variant,value
 67,education-and-health-services,Baseline Jan 2022,indexed,
 68,education-and-health-services,Baseline Jan 2022,indexed,
 69,education-and-health-services,Baseline Jan 2022,indexed,
+70,education-and-health-services,Baseline Jan 2022,indexed,
 0,education-and-health-services,Baseline Jul 2022,indexed,0.0
 1,education-and-health-services,Baseline Jul 2022,indexed,0.66779
 2,education-and-health-services,Baseline Jul 2022,indexed,1.125527
@@ -2627,7 +2665,7 @@ time,industry,series,variant,value
 49,education-and-health-services,Baseline Jul 2022,indexed,6.819426
 50,education-and-health-services,Baseline Jul 2022,indexed,6.886556
 51,education-and-health-services,Baseline Jul 2022,indexed,6.848285
-52,education-and-health-services,Baseline Jul 2022,indexed,
+52,education-and-health-services,Baseline Jul 2022,indexed,6.931534
 53,education-and-health-services,Baseline Jul 2022,indexed,
 54,education-and-health-services,Baseline Jul 2022,indexed,
 55,education-and-health-services,Baseline Jul 2022,indexed,
@@ -2645,6 +2683,7 @@ time,industry,series,variant,value
 67,education-and-health-services,Baseline Jul 2022,indexed,
 68,education-and-health-services,Baseline Jul 2022,indexed,
 69,education-and-health-services,Baseline Jul 2022,indexed,
+70,education-and-health-services,Baseline Jul 2022,indexed,
 2022-01-02,education-and-health-services,12-Month Rolling Baseline,rolling,4.031015
 2022-02-02,education-and-health-services,12-Month Rolling Baseline,rolling,3.804481
 2022-03-02,education-and-health-services,12-Month Rolling Baseline,rolling,3.554708
@@ -2703,6 +2742,7 @@ time,industry,series,variant,value
 2026-08-02,education-and-health-services,12-Month Rolling Baseline,rolling,4.696856
 2026-09-02,education-and-health-services,12-Month Rolling Baseline,rolling,4.666423
 2026-10-02,education-and-health-services,12-Month Rolling Baseline,rolling,4.656882
+2026-11-02,education-and-health-services,12-Month Rolling Baseline,rolling,4.699087
 0,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,0.0
 1,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,0.797343
 2,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,1.451844
@@ -2751,7 +2791,7 @@ time,industry,series,variant,value
 45,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,5.405408
 46,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,5.625759
 47,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,5.689306
-48,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
+48,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,5.757598
 49,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
 50,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
 51,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
@@ -2773,6 +2813,7 @@ time,industry,series,variant,value
 67,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
 68,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
 69,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
+70,leisure-and-hospitality,Baseline Nov 2022 (AI),indexed,
 0,leisure-and-hospitality,Baseline Jan 2021,indexed,0.0
 1,leisure-and-hospitality,Baseline Jan 2021,indexed,0.976786
 2,leisure-and-hospitality,Baseline Jan 2021,indexed,1.727565
@@ -2843,6 +2884,7 @@ time,industry,series,variant,value
 67,leisure-and-hospitality,Baseline Jan 2021,indexed,6.941173
 68,leisure-and-hospitality,Baseline Jan 2021,indexed,7.056183
 69,leisure-and-hospitality,Baseline Jan 2021,indexed,7.166894
+70,leisure-and-hospitality,Baseline Jan 2021,indexed,7.257886
 0,leisure-and-hospitality,Baseline Jan 2022,indexed,0.0
 1,leisure-and-hospitality,Baseline Jan 2022,indexed,0.853518
 2,leisure-and-hospitality,Baseline Jan 2022,indexed,1.374895
@@ -2901,7 +2943,7 @@ time,industry,series,variant,value
 55,leisure-and-hospitality,Baseline Jan 2022,indexed,6.325831
 56,leisure-and-hospitality,Baseline Jan 2022,indexed,6.372766
 57,leisure-and-hospitality,Baseline Jan 2022,indexed,6.437476
-58,leisure-and-hospitality,Baseline Jan 2022,indexed,
+58,leisure-and-hospitality,Baseline Jan 2022,indexed,6.464548
 59,leisure-and-hospitality,Baseline Jan 2022,indexed,
 60,leisure-and-hospitality,Baseline Jan 2022,indexed,
 61,leisure-and-hospitality,Baseline Jan 2022,indexed,
@@ -2913,6 +2955,7 @@ time,industry,series,variant,value
 67,leisure-and-hospitality,Baseline Jan 2022,indexed,
 68,leisure-and-hospitality,Baseline Jan 2022,indexed,
 69,leisure-and-hospitality,Baseline Jan 2022,indexed,
+70,leisure-and-hospitality,Baseline Jan 2022,indexed,
 0,leisure-and-hospitality,Baseline Jul 2022,indexed,0.0
 1,leisure-and-hospitality,Baseline Jul 2022,indexed,0.763746
 2,leisure-and-hospitality,Baseline Jul 2022,indexed,1.399199
@@ -2965,7 +3008,7 @@ time,industry,series,variant,value
 49,leisure-and-hospitality,Baseline Jul 2022,indexed,5.863291
 50,leisure-and-hospitality,Baseline Jul 2022,indexed,5.974657
 51,leisure-and-hospitality,Baseline Jul 2022,indexed,6.033167
-52,leisure-and-hospitality,Baseline Jul 2022,indexed,
+52,leisure-and-hospitality,Baseline Jul 2022,indexed,6.095599
 53,leisure-and-hospitality,Baseline Jul 2022,indexed,
 54,leisure-and-hospitality,Baseline Jul 2022,indexed,
 55,leisure-and-hospitality,Baseline Jul 2022,indexed,
@@ -2983,6 +3026,7 @@ time,industry,series,variant,value
 67,leisure-and-hospitality,Baseline Jul 2022,indexed,
 68,leisure-and-hospitality,Baseline Jul 2022,indexed,
 69,leisure-and-hospitality,Baseline Jul 2022,indexed,
+70,leisure-and-hospitality,Baseline Jul 2022,indexed,
 2022-01-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,4.802716
 2022-02-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,5.23421
 2022-03-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,5.474655
@@ -3041,6 +3085,7 @@ time,industry,series,variant,value
 2026-08-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,5.16509
 2026-09-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,5.424929
 2026-10-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,5.253012
+2026-11-02,leisure-and-hospitality,12-Month Rolling Baseline,rolling,5.36775
 0,other-services,Baseline Nov 2022 (AI),indexed,0.0
 1,other-services,Baseline Nov 2022 (AI),indexed,1.114526
 2,other-services,Baseline Nov 2022 (AI),indexed,2.02841
@@ -3089,7 +3134,7 @@ time,industry,series,variant,value
 45,other-services,Baseline Nov 2022 (AI),indexed,10.337638
 46,other-services,Baseline Nov 2022 (AI),indexed,10.580717
 47,other-services,Baseline Nov 2022 (AI),indexed,10.761564
-48,other-services,Baseline Nov 2022 (AI),indexed,
+48,other-services,Baseline Nov 2022 (AI),indexed,11.126674
 49,other-services,Baseline Nov 2022 (AI),indexed,
 50,other-services,Baseline Nov 2022 (AI),indexed,
 51,other-services,Baseline Nov 2022 (AI),indexed,
@@ -3111,6 +3156,7 @@ time,industry,series,variant,value
 67,other-services,Baseline Nov 2022 (AI),indexed,
 68,other-services,Baseline Nov 2022 (AI),indexed,
 69,other-services,Baseline Nov 2022 (AI),indexed,
+70,other-services,Baseline Nov 2022 (AI),indexed,
 0,other-services,Baseline Jan 2021,indexed,0.0
 1,other-services,Baseline Jan 2021,indexed,1.16662
 2,other-services,Baseline Jan 2021,indexed,2.153815
@@ -3181,6 +3227,7 @@ time,industry,series,variant,value
 67,other-services,Baseline Jan 2021,indexed,13.031861
 68,other-services,Baseline Jan 2021,indexed,13.227261
 69,other-services,Baseline Jan 2021,indexed,13.303451
+70,other-services,Baseline Jan 2021,indexed,13.623963
 0,other-services,Baseline Jan 2022,indexed,0.0
 1,other-services,Baseline Jan 2022,indexed,1.166235
 2,other-services,Baseline Jan 2022,indexed,2.12553
@@ -3239,7 +3286,7 @@ time,industry,series,variant,value
 55,other-services,Baseline Jan 2022,indexed,11.319817
 56,other-services,Baseline Jan 2022,indexed,11.593435
 57,other-services,Baseline Jan 2022,indexed,11.591854
-58,other-services,Baseline Jan 2022,indexed,
+58,other-services,Baseline Jan 2022,indexed,12.008294
 59,other-services,Baseline Jan 2022,indexed,
 60,other-services,Baseline Jan 2022,indexed,
 61,other-services,Baseline Jan 2022,indexed,
@@ -3251,6 +3298,7 @@ time,industry,series,variant,value
 67,other-services,Baseline Jan 2022,indexed,
 68,other-services,Baseline Jan 2022,indexed,
 69,other-services,Baseline Jan 2022,indexed,
+70,other-services,Baseline Jan 2022,indexed,
 0,other-services,Baseline Jul 2022,indexed,0.0
 1,other-services,Baseline Jul 2022,indexed,1.324102
 2,other-services,Baseline Jul 2022,indexed,2.38139
@@ -3303,7 +3351,7 @@ time,industry,series,variant,value
 49,other-services,Baseline Jul 2022,indexed,10.572965
 50,other-services,Baseline Jul 2022,indexed,10.777616
 51,other-services,Baseline Jul 2022,indexed,10.783498
-52,other-services,Baseline Jul 2022,indexed,
+52,other-services,Baseline Jul 2022,indexed,11.080409
 53,other-services,Baseline Jul 2022,indexed,
 54,other-services,Baseline Jul 2022,indexed,
 55,other-services,Baseline Jul 2022,indexed,
@@ -3321,6 +3369,7 @@ time,industry,series,variant,value
 67,other-services,Baseline Jul 2022,indexed,
 68,other-services,Baseline Jul 2022,indexed,
 69,other-services,Baseline Jul 2022,indexed,
+70,other-services,Baseline Jul 2022,indexed,
 2022-01-02,other-services,12-Month Rolling Baseline,rolling,7.508412
 2022-02-02,other-services,12-Month Rolling Baseline,rolling,8.005476
 2022-03-02,other-services,12-Month Rolling Baseline,rolling,8.195857
@@ -3379,3 +3428,4 @@ time,industry,series,variant,value
 2026-08-02,other-services,12-Month Rolling Baseline,rolling,9.276681
 2026-09-02,other-services,12-Month Rolling Baseline,rolling,9.247582
 2026-10-02,other-services,12-Month Rolling Baseline,rolling,9.105255
+2026-11-02,other-services,12-Month Rolling Baseline,rolling,8.874475

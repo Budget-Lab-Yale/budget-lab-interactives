@@ -47,7 +47,7 @@ time,series,variant,value
 45,Baseline Nov 2022 (AI),indexed,5.501739
 46,Baseline Nov 2022 (AI),indexed,5.561685
 47,Baseline Nov 2022 (AI),indexed,5.546998
-48,Baseline Nov 2022 (AI),indexed,
+48,Baseline Nov 2022 (AI),indexed,5.586958
 49,Baseline Nov 2022 (AI),indexed,
 50,Baseline Nov 2022 (AI),indexed,
 51,Baseline Nov 2022 (AI),indexed,
@@ -69,6 +69,7 @@ time,series,variant,value
 67,Baseline Nov 2022 (AI),indexed,
 68,Baseline Nov 2022 (AI),indexed,
 69,Baseline Nov 2022 (AI),indexed,
+70,Baseline Nov 2022 (AI),indexed,
 0,Baseline Jan 2021,indexed,0.0
 1,Baseline Jan 2021,indexed,0.493556
 2,Baseline Jan 2021,indexed,0.864929
@@ -139,6 +140,7 @@ time,series,variant,value
 67,Baseline Jan 2021,indexed,6.553643
 68,Baseline Jan 2021,indexed,6.644609
 69,Baseline Jan 2021,indexed,6.635352
+70,Baseline Jan 2021,indexed,6.736223
 0,Baseline Jan 2022,indexed,0.0
 1,Baseline Jan 2022,indexed,0.452842
 2,Baseline Jan 2022,indexed,0.806425
@@ -197,7 +199,7 @@ time,series,variant,value
 55,Baseline Jan 2022,indexed,5.99437
 56,Baseline Jan 2022,indexed,6.10414
 57,Baseline Jan 2022,indexed,6.109137
-58,Baseline Jan 2022,indexed,
+58,Baseline Jan 2022,indexed,6.19028
 59,Baseline Jan 2022,indexed,
 60,Baseline Jan 2022,indexed,
 61,Baseline Jan 2022,indexed,
@@ -209,6 +211,7 @@ time,series,variant,value
 67,Baseline Jan 2022,indexed,
 68,Baseline Jan 2022,indexed,
 69,Baseline Jan 2022,indexed,
+70,Baseline Jan 2022,indexed,
 0,Baseline Jul 2022,indexed,0.0
 1,Baseline Jul 2022,indexed,0.461675
 2,Baseline Jul 2022,indexed,0.834282
@@ -261,7 +264,7 @@ time,series,variant,value
 49,Baseline Jul 2022,indexed,5.716904
 50,Baseline Jul 2022,indexed,5.794506
 51,Baseline Jul 2022,indexed,5.791167
-52,Baseline Jul 2022,indexed,
+52,Baseline Jul 2022,indexed,5.861224
 53,Baseline Jul 2022,indexed,
 54,Baseline Jul 2022,indexed,
 55,Baseline Jul 2022,indexed,
@@ -279,6 +282,7 @@ time,series,variant,value
 67,Baseline Jul 2022,indexed,
 68,Baseline Jul 2022,indexed,
 69,Baseline Jul 2022,indexed,
+70,Baseline Jul 2022,indexed,
 2022-01-02,12-Month Rolling Baseline,rolling,3.276377
 2022-02-02,12-Month Rolling Baseline,rolling,3.248557
 2022-03-02,12-Month Rolling Baseline,rolling,3.193967
@@ -337,3 +341,4 @@ time,series,variant,value
 2026-08-02,12-Month Rolling Baseline,rolling,3.340021
 2026-09-02,12-Month Rolling Baseline,rolling,3.332249
 2026-10-02,12-Month Rolling Baseline,rolling,3.31909
+2026-11-02,12-Month Rolling Baseline,rolling,3.227105
