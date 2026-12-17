@@ -1,5 +1,5 @@
 release:
-  updated: December 1, 2026
+  updated: December 17, 2026
   version: '1.0'
 tabs:
 - id: current-update
@@ -107,7 +107,7 @@ tabs:
     - augmented-occupations-by-unemployment-duration
 - id: comparisons
   label: Comparisons of AI-Exposed and Unexposed Workers
-  description: Synthetic differences-in-differences estimates of how AI-exposed and AI-unexposed labor market outcomes have evolved since late 2022. Updated quarterly.
+  description: Synthetic differences-in-differences estimates of how AI-exposed and AI-unexposed labor market outcomes have evolved since late 2022. Periods corresponding to the COVID-19 Pandemic are omitted. Updated quarterly.
   figureDefaults:
     xAxisType: quarterly
     xAxisPolicy:
