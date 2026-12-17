@@ -47,6 +47,7 @@ time,series,variant,value
 45,All Sectors,indexed,5.501739
 46,All Sectors,indexed,5.561685
 47,All Sectors,indexed,5.546998
+48,All Sectors,indexed,5.586958
 0,Information,indexed,0.0
 1,Information,indexed,1.913316
 2,Information,indexed,3.452663
@@ -95,6 +96,7 @@ time,series,variant,value
 45,Information,indexed,13.774214
 46,Information,indexed,14.092374
 47,Information,indexed,14.269659
+48,Information,indexed,14.58894
 0,Financial Activities,indexed,0.0
 1,Financial Activities,indexed,0.924442
 2,Financial Activities,indexed,1.740085
@@ -143,6 +145,7 @@ time,series,variant,value
 45,Financial Activities,indexed,8.563979
 46,Financial Activities,indexed,8.781759
 47,Financial Activities,indexed,8.805793
+48,Financial Activities,indexed,9.046284
 0,Professional and Business Services,indexed,0.0
 1,Professional and Business Services,indexed,0.899573
 2,Professional and Business Services,indexed,1.645671
@@ -191,6 +194,7 @@ time,series,variant,value
 45,Professional and Business Services,indexed,8.472097
 46,Professional and Business Services,indexed,8.494763
 47,Professional and Business Services,indexed,8.420846
+48,Professional and Business Services,indexed,8.384867
 2022-11-02,All Sectors,rolling,2.833375
 2022-12-02,All Sectors,rolling,2.90909
 2023-01-02,All Sectors,rolling,3.075741
@@ -239,6 +243,7 @@ time,series,variant,value
 2026-08-02,All Sectors,rolling,3.340021
 2026-09-02,All Sectors,rolling,3.332249
 2026-10-02,All Sectors,rolling,3.31909
+2026-11-02,All Sectors,rolling,3.227105
 2022-11-02,Information,rolling,9.768929
 2022-12-02,Information,rolling,10.084666
 2023-01-02,Information,rolling,10.01992
@@ -287,6 +292,7 @@ time,series,variant,value
 2026-08-02,Information,rolling,12.682268
 2026-09-02,Information,rolling,12.863713
 2026-10-02,Information,rolling,12.794611
+2026-11-02,Information,rolling,12.367942
 2022-11-02,Financial Activities,rolling,5.864302
 2022-12-02,Financial Activities,rolling,6.017756
 2023-01-02,Financial Activities,rolling,5.934308
@@ -335,6 +341,7 @@ time,series,variant,value
 2026-08-02,Financial Activities,rolling,6.455111
 2026-09-02,Financial Activities,rolling,6.670755
 2026-10-02,Financial Activities,rolling,6.773203
+2026-11-02,Financial Activities,rolling,6.833408
 2022-11-02,Professional and Business Services,rolling,5.801342
 2022-12-02,Professional and Business Services,rolling,5.792355
 2023-01-02,Professional and Business Services,rolling,6.050361
@@ -383,3 +390,4 @@ time,series,variant,value
 2026-08-02,Professional and Business Services,rolling,6.148844
 2026-09-02,Professional and Business Services,rolling,6.012579
 2026-10-02,Professional and Business Services,rolling,5.863039
+2026-11-02,Professional and Business Services,rolling,5.518337
