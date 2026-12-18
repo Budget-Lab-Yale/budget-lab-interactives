@@ -35,3 +35,6 @@ echo "state-of-tariffs: asset stamp OK (?v=$stamp)"
 # Stdlib-only by design, so this needs no pip install.
 python scripts/validate-vintages.py --strict
 
+# The detailed-data button links to the tracker repo's latest GitHub release. Fail if that
+# release is not the tracker vintage this tool's data was built on.
+python scripts/check-tracker-release.py
