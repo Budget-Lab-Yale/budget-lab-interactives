@@ -6,8 +6,8 @@ Runs the full data-refresh pipeline against a published Tariff-Model dashboard v
   2. scripts/reconcile-model-data.py              interim data-contract fixes
   3. scripts/build-manifest.py                     regenerate data/manifest.json
 
-Stops on the first failure. Afterward it prints the two remaining manual steps (the editorial
-changes note and the commit/PR/merge).
+Stops on the first failure. Afterward it prints the remaining manual steps (the editorial
+changes note, the tracker data release, and the commit/PR/merge).
 
 Run:  C:/Python314/python.exe update.py <path-to-dashboard-dir>
 """
@@ -46,7 +46,10 @@ def main() -> None:
         "\nupdate: pipeline complete. Remaining manual steps:\n"
         '  1. Update the "Changes since the last update" note for this release in\n'
         "     data/introduction/overview/config.md, then re-run: python scripts/build-manifest.py\n"
-        "  2. Review the diff, commit, open a PR, and merge to publish.\n"
+        "  2. Publish the tracker data release for this tracker vintage (the detailed-data\n"
+        "     button links to it, and CI fails until it exists). In the tariff-rate-tracker repo:\n"
+        "       scripts/publish_github_release.sh <tracker-vintage> <tag> [--scenarios a,b] --publish\n"
+        "  3. Review the diff, commit, open a PR, and merge to publish.\n"
     )
 
 
